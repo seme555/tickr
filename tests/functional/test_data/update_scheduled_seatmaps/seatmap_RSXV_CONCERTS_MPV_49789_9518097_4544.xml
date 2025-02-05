@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T18:53:00.262-04:00">
+<seatmap code="B007-1" desc="B97" displayOrder="167" height="0" id="4544" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="60,-21" code="B97" desc="Seat Layout #B97" height="0" id="7909" type="RESERVED" width="0">
+<rows>
+<row seats="764729,10398,3,4102,XX,1|764730,10399,4,4102,XX,2|764731,10400,5,4102,XX,3|764732,10401,6,4102,XX,4|764733,10402,7,4102,XX,5|764734,10403,8,4102,XX,6|764735,10404,9,4102,XX,7|764736,10405,10,4102,XX,8|764737,10406,11,4102,XX,9|764738,10407,12,4102,XX,10|764739,10408,13,4102,XX,11|764740,10409,14,4102,XX,12|764741,10410,15,4102,XX,13" y_cell_coord="3"/>
