@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T18:13:41.192-04:00">
+<venue code="FENWAYLVN" desc=".Fenway Park (Concert v2025)" display_order="100" id="2622" name="Fenway Park (Concert)" orientation="TOP" public_desc="Fenway Park (Concert)" public_synopsis="" short_public_desc="" stage_desc="Field Direction" timestamp="6/28/2025 3:37 AM EDT">
+<address address1="4 Jersey Street" address2="" city="Boston" country_code="USA" postal_code="02215" postal_code_display="02215" sub_country_code="MA" sub_country_name=""/>
+<pricescales>
+<pricescale code="P01.TR" color="32CD32" desc="P01 TURF (Regular Pricing)" display_order="99" id="4503" max_tickets="6" min_tickets="1" pricescale_group_id="1462" public_desc="Turf Locations" public_synopsis="" short_public_desc="" text_color=""/>
+<pricescale code="PX.ST" color="8B4513" desc="PX BOWL (Suites)" display_order="100" id="4516" max_tickets="6" min_tickets="1" pricescale_group_id="1462" public_desc="Private Suite Locations" public_synopsis="" short_public_desc="" text_color=""/>
