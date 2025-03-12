@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T18:56:27.212-04:00">
+<seatmap code="C008-3" desc="G33" displayOrder="226" height="0" id="4578" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="80,3" code="G33" desc="Seat Layout #G33" height="0" id="7948" type="RESERVED" width="0">
+<rows>
+<row seats="777638,23307,3,3897,15,1" y_cell_coord="3"/>
+<row seats="777639,23308,3,3897,14,1|777640,23309,4,3897,14,2" y_cell_coord="4"/>
+<row seats="777641,23310,3,3897,13,1|777642,23311,4,3897,13,2|777643,23312,5,3897,13,3" y_cell_coord="5"/>
+<row seats="777644,23313,3,3897,12,1|777645,23314,4,3897,12,2|777646,23315,5,3897,12,3|777647,23316,6,3897,12,4|777648,23317,7,3897,12,5" y_cell_coord="6"/>
+<row seats="777649,23318,3,3897,11,1|777650,23319,4,3897,11,2|777651,23320,5,3897,11,3|777652,23321,6,3897,11,4|777653,23322,7,3897,11,5|777654,23323,8,3897,11,6" y_cell_coord="7"/>
+<row seats="777655,23324,3,3897,10,1|777656,23325,4,3897,10,2|777657,23326,5,3897,10,3|777658,23327,6,3897,10,4|777659,23328,7,3897,10,5|777660,23329,8,3897,10,6|777661,23330,9,3897,10,7" y_cell_coord="8"/>
+<row seats="777662,23331,3,3897,09,1|777663,23332,4,3897,09,2|777664,23333,5,3897,09,3|777665,23334,6,3897,09,4|777666,23335,7,3897,09,5|777667,23336,8,3897,09,6|777668,23337,9,3897,09,7|777669,23338,10,3897,09,8|777670,23339,11,3897,09,9" y_cell_coord="9"/>
+<row seats="777671,23340,3,3897,08,1|777672,23341,4,3897,08,2|777673,23342,5,3897,08,3|777674,23343,6,3897,08,4|777675,23344,7,3897,08,5|777676,23345,8,3897,08,6|777677,23346,9,3897,08,7|777678,23347,10,3897,08,8|777679,23348,11,3897,08,9|777680,23349,12,3897,08,10" y_cell_coord="10"/>
+<row seats="777681,23350,3,3897,07,1|777682,23351,4,3897,07,2|777683,23352,5,3897,07,3|777684,23353,6,3897,07,4|777685,23354,7,3897,07,5|777686,23355,8,3897,07,6|777687,23356,9,3897,07,7|777688,23357,10,3897,07,8|777689,23358,11,3897,07,9|777690,23359,12,3897,07,10|777691,23360,13,3897,07,11" y_cell_coord="11"/>
+<row seats="777692,23361,3,3897,06,1|777693,23362,4,3897,06,2|777694,23363,5,3897,06,3|777695,23364,6,3897,06,4|777696,23365,7,3897,06,5|777697,23366,8,3897,06,6|777698,23367,9,3897,06,7|777699,23368,10,3897,06,8|777700,23369,11,3897,06,9|777701,23370,12,3897,06,10|777702,23371,13,3897,06,11|777703,23372,14,3897,06,12|777704,23373,15,3897,06,13" y_cell_coord="12"/>
+<row seats="777705,23374,3,3897,05,1|777706,23375,4,3897,05,2|777707,23376,5,3897,05,3|777708,23377,6,3897,05,4|777709,23378,7,3897,05,5|777710,23379,8,3897,05,6|777711,23380,9,3897,05,7|777712,23381,10,3897,05,8|777713,23382,11,3897,05,9|777714,23383,12,3897,05,10|777715,23384,13,3897,05,11|777716,23385,14,3897,05,12|777717,23386,15,3897,05,13|777718,23387,16,3897,05,14" y_cell_coord="13"/>
+<row seats="777719,23388,3,3897,04,1|777720,23389,4,3897,04,2|777721,23390,5,3897,04,3|777722,23391,6,3897,04,4|777723,23392,7,3897,04,5|777724,23393,8,3897,04,6|777725,23394,9,3897,04,7|777726,23395,10,3897,04,8|777727,23396,11,3897,04,9|777728,23397,12,3897,04,10|777729,23398,13,3897,04,11|777730,23399,14,3897,04,12|777731,23400,15,3897,04,13|777732,23401,16,3897,04,14|777733,23402,17,3897,04,15" y_cell_coord="14"/>
+<row seats="777734,23403,3,3897,03,1|777735,23404,4,3897,03,2|777736,23405,5,3897,03,3|777737,23406,6,3897,03,4|777738,23407,7,3897,03,5|777739,23408,8,3897,03,6|777740,23409,9,3897,03,7|777741,23410,10,3897,03,8|777742,23411,11,3897,03,9|777743,23412,12,3897,03,10|777744,23413,13,3897,03,11|777745,23414,14,3897,03,12|777746,23415,15,3897,03,13|777747,23416,16,3897,03,14|777748,23417,17,3897,03,15|777749,23418,18,3897,03,16|777750,23419,19,3897,03,17" y_cell_coord="15"/>
+<row seats="777751,23420,3,3897,02,1|777752,23421,4,3897,02,2|777753,23422,5,3897,02,3|777754,23423,6,3897,02,4|777755,23424,7,3897,02,5|777756,23425,8,3897,02,6|777757,23426,9,3897,02,7|777758,23427,10,3897,02,8|777759,23428,11,3897,02,9|777760,23429,12,3897,02,10|777761,23430,13,3897,02,11|777762,23431,14,3897,02,12|777763,23432,15,3897,02,13|777764,23433,16,3897,02,14|777765,23434,17,3897,02,15|777766,23435,18,3897,02,16" y_cell_coord="16"/>
+<row seats="777767,23436,3,3897,01,1|777768,23437,4,3897,01,2|777769,23438,5,3897,01,3|777770,23439,6,3897,01,4|777771,23440,7,3897,01,5|777772,23441,8,3897,01,6|777773,23442,9,3897,01,7|777774,23443,10,3897,01,8|777775,23444,11,3897,01,9|777776,23445,12,3897,01,10|777777,23446,13,3897,01,11|777778,23447,14,3897,01,12|777779,23448,15,3897,01,13|777780,23449,16,3897,01,14" y_cell_coord="17"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="174,23" enabled="true" id="143535" image_path="" metadata="" text="Grandsstand G33 - LEFT FIELD" type="TEXT"/>
+<trim coord="100,63" enabled="true" id="143536" image_path="" metadata="" text="15" type="TEXT"/>
+<trim coord="100,84" enabled="true" id="143537" image_path="" metadata="" text="14" type="TEXT"/>
+<trim coord="100,105" enabled="true" id="143538" image_path="" metadata="" text="13" type="TEXT"/>
+<trim coord="100,126" enabled="true" id="143539" image_path="" metadata="" text="12" type="TEXT"/>
+<trim coord="100,147" enabled="true" id="143540" image_path="" metadata="" text="11" type="TEXT"/>
+<trim coord="100,168" enabled="true" id="143541" image_path="" metadata="" text="10" type="TEXT"/>
+<trim coord="100,189" enabled="true" id="143542" image_path="" metadata="" text="09" type="TEXT"/>
+<trim coord="100,210" enabled="true" id="143543" image_path="" metadata="" text="08" type="TEXT"/>
+<trim coord="100,231" enabled="true" id="143544" image_path="" metadata="" text="07" type="TEXT"/>
+<trim coord="100,252" enabled="true" id="143545" image_path="" metadata="" text="06" type="TEXT"/>
+<trim coord="100,273" enabled="true" id="143546" image_path="" metadata="" text="05" type="TEXT"/>
+<trim coord="100,294" enabled="true" id="143547" image_path="" metadata="" text="04" type="TEXT"/>
+<trim coord="100,315" enabled="true" id="143548" image_path="" metadata="" text="03" type="TEXT"/>
+<trim coord="100,336" enabled="true" id="143549" image_path="" metadata="" text="02" type="TEXT"/>
+<trim coord="100,357" enabled="true" id="143550" image_path="" metadata="" text="01" type="TEXT"/>
+<trim coord="5,6" enabled="true" id="143551" image_path="" metadata="" target_seat_map_id="4576" text="To G32" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="363,172" enabled="true" id="143552" image_path="" metadata="" text="# = NOT AN AISLE" type="TEXT"/>
+<trim coord="388,187" enabled="true" id="143553" image_path="" metadata="" text="END SEAT ALONG WALL" type="TEXT"/>
+<trim coord="263,151" enabled="true" id="143554" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="163,67" enabled="true" id="143555" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="183,89" enabled="true" id="143556" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="204,110" enabled="true" id="143557" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="242,130" enabled="true" id="143558" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="283,172" enabled="true" id="143559" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="323,192" enabled="true" id="143560" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="341,215" enabled="true" id="143561" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="365,234" enabled="true" id="143562" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="403,256" enabled="true" id="143563" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="423,279" enabled="true" id="143564" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="441,300" enabled="true" id="143565" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="480,320" enabled="true" id="143566" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="461,342" enabled="true" id="143567" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="423,361" enabled="true" id="143568" image_path="" metadata="" text="#" type="TEXT"/>
+<trim coord="441,5" enabled="true" id="143569" image_path="" metadata="" target_seat_map_id="4573" text="Loop to G10" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="212,401" enabled="true" id="143570" image_path="" metadata="" target_seat_map_id="4543" text="To B163-B165" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3897" mask="23307-23449"/>
+</section_config>
+<venue_config mask="23307-23449" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="60.75" currency="USD" display_order="1" id="4521" mask="23313-23314|23318-23319|23324-23327|23331-23334|23340-23343|23350-23353|23361-23364|23374-23377|23388-23391|23403-23406|23420-23423|23436-23439" ref_price="32.25"/>
+<pricescale all_in_ref_price="60.75" currency="USD" display_order="2" id="4522" mask="23307-23312|23315-23317|23320-23323|23328-23330|23335-23339|23344-23349|23354-23360|23365-23373|23378-23387|23392-23402|23407-23419|23424-23435|23440-23449" ref_price="32.25"/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1244" mask="23307-23449"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1229" mask="23307-23449"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="23307-23449"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

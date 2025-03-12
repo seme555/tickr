@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:02:00.321-04:00">
+<seatmap code="K004-1" desc="SK1, SK2" displayOrder="602" height="0" id="4649" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="0,0" code="K608" desc="(SK1) Pavilion Suite K1" height="0" id="8162" type="RESERVED" width="0">
+<rows>
+<row seats="792555,38224,3,3736,1,13|792556,38225,4,3736,1,14|792557,38226,5,3736,1,15|792558,38227,6,3736,1,16|792559,38228,7,3736,1,17|792560,38229,8,3736,1,18|792561,38230,9,3736,1,19|792562,38231,10,3736,1,20" y_cell_coord="3"/>
+<row seats="792563,38232,6,3736,1,8|792564,38233,7,3736,1,9|792565,38234,8,3736,1,10|792566,38235,9,3736,1,11|792567,38236,10,3736,1,12" y_cell_coord="4"/>
+<row seats="792568,38237,4,3736,1,1|792569,38238,5,3736,1,2|792570,38239,6,3736,1,3|792571,38240,7,3736,1,4|792572,38241,8,3736,1,5|792573,38242,9,3736,1,6|792574,38243,10,3736,1,7" y_cell_coord="5"/>
+</rows>
+</layout>
+<layout cell_coord="180,0" code="K610" desc="(SB2) Pavilion Suite K2" height="0" id="8164" type="RESERVED" width="0">
+<rows>
+<row seats="792595,38264,3,3738,1,13|792596,38265,4,3738,1,14|792597,38266,5,3738,1,15|792598,38267,6,3738,1,16|792599,38268,7,3738,1,17|792600,38269,8,3738,1,18|792601,38270,9,3738,1,19|792602,38271,10,3738,1,20" y_cell_coord="3"/>
+<row seats="792603,38272,3,3738,1,8|792604,38273,4,3738,1,9|792605,38274,5,3738,1,10|792606,38275,6,3738,1,11|792607,38276,7,3738,1,12" y_cell_coord="4"/>
+<row seats="792608,38277,3,3738,1,1|792609,38278,4,3738,1,2|792610,38279,5,3738,1,3|792611,38280,6,3738,1,4|792612,38281,7,3738,1,5|792613,38282,8,3738,1,6|792614,38283,9,3738,1,7" y_cell_coord="5"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="70,43" enabled="true" id="144993" image_path="" metadata="" text="PAVILION LEVEL SUITE SK1" type="TEXT"/>
+<trim coord="249,43" enabled="true" id="144994" image_path="" metadata="" text="PAVILION LEVEL SUITE SK2" type="TEXT"/>
+<trim coord="101,138" enabled="true" id="144995" image_path="" metadata="" text="| = Wall can be opened to provide double occupancy" type="TEXT"/>
+<trim coord="6,6" enabled="true" id="144996" image_path="" metadata="" target_seat_map_id="4648" text="To SUITES SB1-SB6" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="322,6" enabled="true" id="144997" image_path="" metadata="" target_seat_map_id="4651" text="To SUITES SK3-SK6" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="5,172" enabled="true" id="144998" image_path="" metadata="" target_seat_map_id="4642" text="To PB10" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="227,66" enabled="true" id="144999" image_path="" metadata="" text="|" type="TEXT"/>
+<trim coord="228,86" enabled="true" id="145000" image_path="" metadata="" text="|" type="TEXT"/>
+</trims>
+<section_config>
+<section id="3736" mask="38224-38243"/>
+<section id="3738" mask="38264-38283"/>
+</section_config>
+<venue_config mask="38224-38243|38264-38283" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="105.00" currency="USD" display_order="1" id="4516" mask="38224-38243|38264-38283" ref_price="72.25"/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2363">
+<extended_def id="1229" mask="38224-38243|38264-38283"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="38224-38243|38264-38283"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

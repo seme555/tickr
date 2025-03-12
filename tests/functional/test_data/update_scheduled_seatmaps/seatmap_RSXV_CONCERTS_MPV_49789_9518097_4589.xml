@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T18:57:51.083-04:00">
+<seatmap code="C013-3" desc="L41, L41U" displayOrder="247" height="0" id="4589" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="0,105" code="L41" desc="Seat Layout #L41" height="0" id="7955" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="80,0" code="L41U" desc="Seat Layout #L41U" height="0" id="8012" type="RESERVED" width="0">
+<rows/>
+</layout>
+</layouts>
+<trims>
+<trim coord="288,10" enabled="true" id="143911" image_path="" metadata="" text="RIGHT FIELD BLEACHER" type="TEXT"/>
+<trim coord="102,171" enabled="true" id="143912" image_path="" metadata="" text="45" type="TEXT"/>
+<trim coord="102,192" enabled="true" id="143913" image_path="" metadata="" text="44" type="TEXT"/>
+<trim coord="102,213" enabled="true" id="143914" image_path="" metadata="" text="43" type="TEXT"/>
+<trim coord="102,234" enabled="true" id="143915" image_path="" metadata="" text="42" type="TEXT"/>
+<trim coord="102,255" enabled="true" id="143916" image_path="" metadata="" text="41" type="TEXT"/>
+<trim coord="102,276" enabled="true" id="143917" image_path="" metadata="" text="40" type="TEXT"/>
+<trim coord="102,297" enabled="true" id="143918" image_path="" metadata="" text="39" type="TEXT"/>
+<trim coord="102,318" enabled="true" id="143919" image_path="" metadata="" text="38" type="TEXT"/>
+<trim coord="102,339" enabled="true" id="143920" image_path="" metadata="" text="37" type="TEXT"/>
+<trim coord="102,359" enabled="true" id="143921" image_path="" metadata="" text="36" type="TEXT"/>
+<trim coord="102,380" enabled="true" id="143922" image_path="" metadata="" text="35" type="TEXT"/>
+<trim coord="102,401" enabled="true" id="143923" image_path="" metadata="" text="34" type="TEXT"/>
+<trim coord="102,422" enabled="true" id="143924" image_path="" metadata="" text="33" type="TEXT"/>
+<trim coord="102,443" enabled="true" id="143925" image_path="" metadata="" text="32" type="TEXT"/>
+<trim coord="102,464" enabled="true" id="143926" image_path="" metadata="" text="31" type="TEXT"/>
+<trim coord="102,485" enabled="true" id="143927" image_path="" metadata="" text="30" type="TEXT"/>
+<trim coord="102,506" enabled="true" id="143928" image_path="" metadata="" text="29" type="TEXT"/>
+<trim coord="102,527" enabled="true" id="143929" image_path="" metadata="" text="28" type="TEXT"/>
+<trim coord="102,548" enabled="true" id="143930" image_path="" metadata="" text="27" type="TEXT"/>
+<trim coord="102,569" enabled="true" id="143931" image_path="" metadata="" text="26" type="TEXT"/>
+<trim coord="102,590" enabled="true" id="143932" image_path="" metadata="" text="25" type="TEXT"/>
+<trim coord="102,611" enabled="true" id="143933" image_path="" metadata="" text="24" type="TEXT"/>
+<trim coord="102,632" enabled="true" id="143934" image_path="" metadata="" text="23" type="TEXT"/>
+<trim coord="102,653" enabled="true" id="143935" image_path="" metadata="" text="22" type="TEXT"/>
+<trim coord="102,675" enabled="true" id="143936" image_path="" metadata="" text="21" type="TEXT"/>
+<trim coord="102,696" enabled="true" id="143937" image_path="" metadata="" text="20" type="TEXT"/>
+<trim coord="102,717" enabled="true" id="143938" image_path="" metadata="" text="19" type="TEXT"/>
+<trim coord="102,738" enabled="true" id="143939" image_path="" metadata="" text="18" type="TEXT"/>
+<trim coord="102,759" enabled="true" id="143940" image_path="" metadata="" text="17" type="TEXT"/>
+<trim coord="102,780" enabled="true" id="143941" image_path="" metadata="" text="16" type="TEXT"/>
+<trim coord="102,801" enabled="true" id="143942" image_path="" metadata="" text="15" type="TEXT"/>
+<trim coord="102,822" enabled="true" id="143943" image_path="" metadata="" text="14" type="TEXT"/>
+<trim coord="102,843" enabled="true" id="143944" image_path="" metadata="" text="13" type="TEXT"/>
+<trim coord="102,864" enabled="true" id="143945" image_path="" metadata="" text="12" type="TEXT"/>
+<trim coord="102,885" enabled="true" id="143946" image_path="" metadata="" text="11" type="TEXT"/>
+<trim coord="102,906" enabled="true" id="143947" image_path="" metadata="" text="10" type="TEXT"/>
+<trim coord="102,927" enabled="true" id="143948" image_path="" metadata="" text="09" type="TEXT"/>
+<trim coord="102,948" enabled="true" id="143949" image_path="" metadata="" text="08" type="TEXT"/>
+<trim coord="20,966" enabled="true" id="143950" image_path="" metadata="" text="07" type="TEXT"/>
+<trim coord="20,987" enabled="true" id="143951" image_path="" metadata="" text="06" type="TEXT"/>
+<trim coord="20,1008" enabled="true" id="143952" image_path="" metadata="" text="05" type="TEXT"/>
+<trim coord="20,1029" enabled="true" id="143953" image_path="" metadata="" text="04" type="TEXT"/>
+<trim coord="20,1050" enabled="true" id="143954" image_path="" metadata="" text="03" type="TEXT"/>
+<trim coord="99,89" enabled="true" id="143955" image_path="" metadata="" text="48" type="TEXT"/>
+<trim coord="102,129" enabled="true" id="143956" image_path="" metadata="" text="47" type="TEXT"/>
+<trim coord="102,150" enabled="true" id="143957" image_path="" metadata="" text="46" type="TEXT"/>
+<trim coord="603,5" enabled="true" id="143958" image_path="" metadata="" target_seat_map_id="4588" text="To L42/L42U" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="164,1077" enabled="true" id="143959" image_path="" metadata="" text="w               w   w               w    w              w    w" type="TEXT"/>
+<trim coord="486,1088" enabled="true" id="143960" image_path="assets/images/seatMapImages/ADArestroom.gif" metadata=",null" text="" type="SYMBOL"/>
+<trim coord="133,1088" enabled="true" id="143961" image_path="assets/images/seatMapImages/ADArestroom.gif" metadata=",null" text="" type="SYMBOL"/>
+<trim coord="313,28" enabled="true" id="143962" image_path="" metadata="" text="L41 &amp; L41U " type="TEXT"/>
+<trim coord="5,5" enabled="true" id="143963" image_path="" metadata="" target_seat_map_id="4591" text="To L39/L39U" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="580,1093" enabled="true" id="143964" image_path="" metadata="" target_seat_map_id="4588" text="To L42/L42U" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="98,1095" enabled="true" id="143965" image_path="" metadata="" text=" 01" type="TEXT"/>
+<trim coord="5,1097" enabled="true" id="143966" image_path="" metadata="" target_seat_map_id="4590" text="To L40" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3917" mask="26380-27350"/>
+<section id="3912" mask="29252-29315"/>
+</section_config>
+<venue_config mask="" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale currency="" display_order="1" id="4534" mask="26380-27350|29252-29315" ref_price=""/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1234" mask="27335|27338-27339|27342-27343|27346-27347"/>
+<extended_def id="1236" mask="27336-27337|27340-27341|27344-27345|27348"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1227" mask="26380-27348|29252-29315"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask=""/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

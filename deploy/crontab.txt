@@ -1,0 +1,26 @@
+# /home/evizent/evizent-core/deploy/crontab.txt
+#first 4 items require manual entry, so trigger manually as well
+### Update Ticket Schedules
+# At 6:00am every Monday - https://crontab.guru/#0_6_*_*_1
+#0 6 * * 1 cd /home/evizent/evizent-core && deploy/run.sh update_ticket_schedules
+
+### Update Scheduled Events
+# At 7:00am every Monday and Thursday - https://crontab.guru/#0_7_*_*_1,4
+#0 2 * * 1,4 cd /home/evizent/evizent-core && deploy/run.sh update_scheduled_events
+
+### Update Skybox Venues
+# At 8:00am every Monday and Thursday - https://crontab.guru/#0_8_*_*_1,4
+#0 8 * * 1,4 cd /home/evizent/evizent-core && deploy/run.sh update_skybox_venues
+
+### Ingest Datasets
+# At 5:15am every Monday and Thursday - https://crontab.guru/#15_5_*_*_1,4
+# 15 5 * * 1,4 cd /home/evizent/evizent-core && deploy/run.sh ingest_verified_datasets
+# 20 5 * * 1,4 cd /home/evizent/evizent-core && deploy/run.sh ingest_event_fees
+
+### Sync Skybox Inventory
+# Eleven times every day - https://crontab.guru/#00_0,3,5,7,9,11,13,15,17,19,21_*_*_*
+#00 0,5,10,15,20 * * * cd /home/evizent/evizent-core && deploy/run.sh sync_skybox_inventory
+
+### Verify Skybox Inventory
+# Four times every day - https://crontab.guru/#20_2,8,14,23_*_*_*
+#20 2 * * * cd /home/evizent/evizent-core && deploy/run.sh verify_skybox_inventory

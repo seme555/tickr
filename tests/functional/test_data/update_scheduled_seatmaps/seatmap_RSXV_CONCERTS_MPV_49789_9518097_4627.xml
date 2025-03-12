@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:00:48.627-04:00">
+<seatmap code="H003-1" desc="AP09, AP09SR" displayOrder="413" height="0" id="4627" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="0,-21" code="PCS9" desc="Seat Layout #PCS9" height="0" id="8105" type="RESERVED" width="0">
+<rows>
+<row seats="787792,33461,3,3857,5,101|787793,33462,4,3857,5,102|787794,33463,5,3857,5,103|787795,33464,6,3857,5,104|787796,33465,7,3857,5,105|787797,33466,8,3857,5,106|787798,33467,19,3857,5,115|787799,33468,20,3857,5,116|787800,33469,21,3857,5,117|787801,33470,22,3857,5,118" y_cell_coord="3"/>
+</rows>
+</layout>
+<layout cell_coord="0,63" code="PC09" desc="Seat Layout #PC09" height="0" id="8031" type="RESERVED" width="0">
+<rows>
+<row seats="785308,30977,3,3844,5,1|785309,30978,4,3844,5,2|785310,30979,5,3844,5,3|785311,30980,6,3844,5,4|785312,30981,7,3844,5,5|785313,30982,8,3844,5,6|785314,30983,19,3844,5,15|785315,30984,20,3844,5,16|785316,30985,21,3844,5,17|785317,30986,22,3844,5,18" y_cell_coord="3"/>
+<row seats="785318,30987,3,3844,4,1|785319,30988,4,3844,4,2|785320,30989,5,3844,4,3|785321,30990,6,3844,4,4|785322,30991,7,3844,4,5|785323,30992,8,3844,4,6|785324,30993,10,3844,4,7|785325,30994,11,3844,4,8|785326,30995,12,3844,4,9|785327,30996,13,3844,4,10|785328,30997,14,3844,4,11|785329,30998,15,3844,4,12|785330,30999,16,3844,4,13|785331,31000,17,3844,4,14|785332,31001,19,3844,4,15|785333,31002,20,3844,4,16|785334,31003,21,3844,4,17|785335,31004,22,3844,4,18" y_cell_coord="4"/>
+<row seats="785336,31005,3,3844,3,1|785337,31006,4,3844,3,2|785338,31007,5,3844,3,3|785339,31008,6,3844,3,4|785340,31009,7,3844,3,5|785341,31010,8,3844,3,6|785342,31011,19,3844,3,15|785343,31012,20,3844,3,16|785344,31013,21,3844,3,17|785345,31014,22,3844,3,18" y_cell_coord="5"/>
+<row seats="785346,31015,3,3844,2,1|785347,31016,4,3844,2,2|785348,31017,5,3844,2,3|785349,31018,6,3844,2,4|785350,31019,7,3844,2,5|785351,31020,8,3844,2,6|785352,31021,9,3844,2,7|785353,31022,10,3844,2,8|785354,31023,11,3844,2,9|785355,31024,12,3844,2,10|785356,31025,13,3844,2,11|785357,31026,14,3844,2,12|785358,31027,15,3844,2,13|785359,31028,16,3844,2,14|785360,31029,17,3844,2,15|785361,31030,18,3844,2,16|785362,31031,19,3844,2,17|785363,31032,20,3844,2,18" y_cell_coord="6"/>
+<row seats="785364,31033,3,3844,1,1|785365,31034,4,3844,1,2|785366,31035,5,3844,1,3|785367,31036,6,3844,1,4|785368,31037,7,3844,1,5|785369,31038,8,3844,1,6|785370,31039,9,3844,1,7|785371,31040,10,3844,1,8|785372,31041,11,3844,1,9|785373,31042,12,3844,1,10|785374,31043,13,3844,1,11|785375,31044,14,3844,1,12|785376,31045,15,3844,1,13|785377,31046,16,3844,1,14|785378,31047,17,3844,1,15|785379,31048,18,3844,1,16|785380,31049,19,3844,1,17|785381,31050,20,3844,1,18" y_cell_coord="7"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="161,21" enabled="true" id="144710" image_path="" metadata="" text="AURA PAVILION CLUB - FIRST BASE - AP09" type="TEXT"/>
+<trim coord="23,131" enabled="true" id="144711" image_path="" metadata="" text="5" type="TEXT"/>
+<trim coord="23,152" enabled="true" id="144712" image_path="" metadata="" text="4" type="TEXT"/>
+<trim coord="23,172" enabled="true" id="144713" image_path="" metadata="" text="3" type="TEXT"/>
+<trim coord="23,193" enabled="true" id="144714" image_path="" metadata="" text="2" type="TEXT"/>
+<trim coord="23,214" enabled="true" id="144715" image_path="" metadata="" text="1" type="TEXT"/>
+<trim coord="148,93" enabled="true" id="144716" image_path="" metadata="" text="DRINKRAIL/BARSTOOL SEATING - ROW 5" type="TEXT"/>
+<trim coord="4,86" enabled="true" id="144717" image_path="" metadata="" target_seat_map_id="4629" text="To AP11" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="445,85" enabled="true" id="144718" image_path="" metadata="" target_seat_map_id="4625" text="To AP07" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="222,131" enabled="true" id="144719" image_path="" metadata="" text="w    w              w    w" type="TEXT"/>
+<trim coord="270,114" enabled="true" id="144720" image_path="assets/images/seatMapImages/ADArestroom.gif" metadata=",null" text="" type="SYMBOL"/>
+<trim coord="445,4" enabled="true" id="144721" image_path="" metadata="" target_seat_map_id="4641" text="To PB09" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="6,6" enabled="true" id="144722" image_path="" metadata="" target_seat_map_id="4643" text="To PB11" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3857" mask="33461-33470"/>
+<section id="3844" mask="30977-31050"/>
+</section_config>
+<venue_config mask="30977-31050|33461-33470" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="71.75" currency="USD" display_order="1" id="4517" mask="30977-30978|30987-30988|31005-31006" ref_price="42.25"/>
+<pricescale all_in_ref_price="71.75" currency="USD" display_order="2" id="4518" mask="30979-30986|30989-31004|31007-31050" ref_price="42.25"/>
+<pricescale currency="" display_order="3" id="4534" mask="33461-33470" ref_price=""/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1234" mask="30994-30995|30998-30999"/>
+<extended_def id="1236" mask="30993|30996-30997|31000"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1228" mask="30977-31050|33461-33470"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="30977-31050|33461-33470"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

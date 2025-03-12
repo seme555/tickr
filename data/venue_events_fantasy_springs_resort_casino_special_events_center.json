@@ -1,0 +1,642 @@
+[
+  {
+    "id": 5217305,
+    "name": "Jim Jefferies (Rescheduled from 02/15/2025)",
+    "date": "2026-02-21T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 20108,
+    "performer": {
+      "id": 20108,
+      "name": "Jim Jefferies",
+      "eventType": "THEATER",
+      "category": {
+        "id": 11,
+        "name": "Comedy",
+        "eventType": "THEATER"
+      }
+    },
+    "keywords": "Jim Jefferies, Fantasy Springs Resort Casino, Indio, CA, Jim Jefferies (Rescheduled from 02/15/2025)",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5217305"
+  },
+  {
+    "id": 5368571,
+    "name": "Los Dos Carnales (Rescheduled from 5/2)",
+    "date": "2025-08-01T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 131920,
+    "performer": {
+      "id": 131920,
+      "name": "Los Dos Carnales",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 52,
+        "name": "Latin Music",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Los Dos Carnales, Fantasy Springs Resort Casino, Indio, CA, Los Dos Carnales (Rescheduled from 5/2)",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 157718402,
+    "stubhubEventUrl": "https://www.stubhub.com/los-dos-carnales-indio-tickets-8-1-2025/event/157718402",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5368571"
+  },
+  {
+    "id": 5610270,
+    "name": "Pedro Fernandez",
+    "date": "2025-11-09T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 14367,
+    "performer": {
+      "id": 14367,
+      "name": "Pedro Fernandez",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 52,
+        "name": "Latin Music",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Pedro Fernandez, Fantasy Springs Resort Casino, Indio, CA, Pedro Fernandez",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 157499740,
+    "stubhubEventUrl": "https://www.stubhub.com/pedro-fernandez-indio-tickets-11-9-2025/event/157499740/",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5610270"
+  },
+  {
+    "id": 5611112,
+    "name": "Alicia Villarreal (21+ Event)",
+    "date": "2025-08-23T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 34327,
+    "performer": {
+      "id": 34327,
+      "name": "Alicia Villarreal",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 52,
+        "name": "Latin Music",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Alicia Villarreal, Fantasy Springs Resort Casino, Indio, CA, Alicia Villarreal (21+ Event)",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 157499693,
+    "stubhubEventUrl": "https://www.stubhub.com/alicia-villarreal-indio-tickets-8-23-2025/event/157499693/",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5611112"
+  },
+  {
+    "id": 5700006,
+    "name": "Dustin Lynch",
+    "date": "2025-07-18T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 31861,
+    "performer": {
+      "id": 31861,
+      "name": "Dustin Lynch",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 14,
+        "name": "Country and Folk",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Dustin Lynch, Fantasy Springs Resort Casino, Indio, CA, Dustin Lynch",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 157974902,
+    "stubhubEventUrl": "https://www.stubhub.com/dustin-lynch-indio-tickets-7-18-2025/event/157974902/",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5700006"
+  },
+  {
+    "id": 5713396,
+    "name": "Sebastian Maniscalco",
+    "date": "2025-11-15T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 29424,
+    "performer": {
+      "id": 29424,
+      "name": "Sebastian Maniscalco",
+      "eventType": "THEATER",
+      "category": {
+        "id": 11,
+        "name": "Comedy",
+        "eventType": "THEATER"
+      }
+    },
+    "keywords": "Sebastian Maniscalco, Fantasy Springs Resort Casino, Indio, CA, Sebastian Maniscalco",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 158036949,
+    "stubhubEventUrl": "https://www.stubhub.com/sebastian-maniscalco-indio-tickets-11-15-2025/event/158036949/",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5713396"
+  },
+  {
+    "id": 5715016,
+    "name": "Daryl Hall",
+    "date": "2025-11-01T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 5066,
+    "performer": {
+      "id": 5066,
+      "name": "Daryl Hall",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 17,
+        "name": "Pop",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Daryl Hall, Fantasy Springs Resort Casino, Indio, CA, Daryl Hall",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 158049329,
+    "stubhubEventUrl": "https://www.stubhub.com/daryl-hall-indio-tickets-11-1-2025/event/158049329/",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5715016"
+  },
+  {
+    "id": 5732197,
+    "name": "Kool And The Gang (21+ Event)",
+    "date": "2025-10-10T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 447,
+    "performer": {
+      "id": 447,
+      "name": "Kool And The Gang",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 20,
+        "name": "R&B",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Kool And The Gang, Fantasy Springs Resort Casino, Indio, CA, Kool And The Gang (21+ Event)",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/bf21cd87-f92a-43a9-b215-5394c8553d0a.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5732197"
+  },
+  {
+    "id": 5746740,
+    "name": "Boz Scaggs",
+    "date": "2025-10-17T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 109,
+    "performer": {
+      "id": 109,
+      "name": "Boz Scaggs",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 21,
+        "name": "Adult Contemporary",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Boz Scaggs, Fantasy Springs Resort Casino, Indio, CA, Boz Scaggs",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5746740"
+  },
+  {
+    "id": 5757092,
+    "name": "IL Divo",
+    "date": "2026-03-21T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 7870,
+    "performer": {
+      "id": 7870,
+      "name": "IL Divo",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 21,
+        "name": "Adult Contemporary",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "IL Divo, Fantasy Springs Resort Casino, Indio, CA, IL Divo",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/285f11bf-64fe-4be0-9230-5996a3430a39.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5757092"
+  },
+  {
+    "id": 5758749,
+    "name": "Public Enemy",
+    "date": "2025-09-06T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 3460,
+    "performer": {
+      "id": 3460,
+      "name": "Public Enemy",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 15,
+        "name": "Rap/Hip Hop",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Public Enemy, Fantasy Springs Resort Casino, Indio, CA, Public Enemy",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5758749"
+  },
+  {
+    "id": 5787441,
+    "name": "Jeff Dunham",
+    "date": "2025-10-25T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 2660,
+    "performer": {
+      "id": 2660,
+      "name": "Jeff Dunham",
+      "eventType": "THEATER",
+      "category": {
+        "id": 11,
+        "name": "Comedy",
+        "eventType": "THEATER"
+      }
+    },
+    "keywords": "Jeff Dunham, Fantasy Springs Resort Casino, Indio, CA, Jeff Dunham",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5787441"
+  },
+  {
+    "id": 5797416,
+    "name": "Intocable",
+    "date": "2025-10-19T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 3945,
+    "performer": {
+      "id": 3945,
+      "name": "Intocable",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 52,
+        "name": "Latin Music",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Intocable, Fantasy Springs Resort Casino, Indio, CA, Intocable",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5797416"
+  },
+  {
+    "id": 5814849,
+    "name": "Foreigner (18+ Event)",
+    "date": "2025-09-27T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 298,
+    "performer": {
+      "id": 298,
+      "name": "Foreigner",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 18,
+        "name": "Rock",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Foreigner, Fantasy Springs Resort Casino, Indio, CA, Foreigner (18+ Event)",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/ef591997-0669-427d-b73c-d47d7af39105.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5814849"
+  },
+  {
+    "id": 5857204,
+    "name": "Golden Boy Boxing Series (Manuel Flores vs. Jorge Chavez)",
+    "date": "2025-07-24T18:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 31164,
+    "performer": {
+      "id": 31164,
+      "name": "Golden Boy Boxing Series",
+      "eventType": "SPORT",
+      "category": {
+        "id": 32,
+        "name": "Boxing and Fighting",
+        "eventType": "SPORT"
+      }
+    },
+    "keywords": "Golden Boy Boxing Series, Fantasy Springs Resort Casino, Indio, CA, Golden Boy Boxing Series (Manuel Flores vs. Jorge Chavez)",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/a9f1152a-8c6f-45ca-a279-30683e4daf08.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5857204"
+  },
+  {
+    "id": 5868877,
+    "name": "Midland",
+    "date": "2025-12-06T20:00:00",
+    "venue": {
+      "id": 3785,
+      "name": "Fantasy Springs Resort Casino",
+      "address": "84245 Indio Springs Dr",
+      "city": "Indio",
+      "state": "CA",
+      "country": "US",
+      "postalCode": "92203",
+      "phone": "(760) 342-5000",
+      "timeZone": "America/Los_Angeles"
+    },
+    "performerId": 56480,
+    "performer": {
+      "id": 56480,
+      "name": "Midland",
+      "eventType": "CONCERT",
+      "category": {
+        "id": 14,
+        "name": "Country and Folk",
+        "eventType": "CONCERT"
+      }
+    },
+    "keywords": "Midland, Fantasy Springs Resort Casino, Indio, CA, Midland",
+    "chartUrl": "http://d2o50i5c2dr30a.cloudfront.net/bf21cd87-f92a-43a9-b215-5394c8553d0a.jpg",
+    "stubhubEventId": 0,
+    "stubhubEventUrl": "",
+    "tags": null,
+    "notes": null,
+    "eiEventId": 0,
+    "optOutReplenishment": false,
+    "ticketCount": null,
+    "mySoldTickets": 0,
+    "myCancelledTickets": 0,
+    "disabled": false,
+    "vividSeatsEventUrl": "http://www.vividseats.com/shop/viewTickets.shtml?productionId=5868877"
+  }
+]

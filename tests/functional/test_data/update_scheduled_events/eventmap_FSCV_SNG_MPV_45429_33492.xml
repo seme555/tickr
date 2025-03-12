@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T15:14:14.629-07:00">
+<venue code="EVCNT_25" desc="Special Events Center" display_order="11" id="6596" name="25 Fantasy Springs Resort Casino Special Events Center" orientation="TOP" public_desc="25 Fantasy Springs Resort Casino Special Events Center" public_synopsis="" short_public_desc="" stage_desc="Stage" timestamp="6/28/2025 1:56 AM PDT">
+<address address1="84-245 Indio Springs Pkwy" address2="" city="Indio" country_code="USA" postal_code="92203" postal_code_display="92203" sub_country_code="CA" sub_country_name=""/>
+<pricescales>
+<pricescale code="P3" color="47A3DB" desc="P3" display_order="3" id="10532" max_tickets="8" min_tickets="1" pricescale_group_id="4768" public_desc="Price 3" public_synopsis="" short_public_desc="" text_color=""/>
+<pricescale code="PREM1" color="FF6600" desc="Premium 1" display_order="90" id="10535" max_tickets="8" min_tickets="1" pricescale_group_id="4768" public_desc="Premium 1" public_synopsis="" short_public_desc="" text_color=""/>
+<pricescale code="P1" color="249B32" desc="P1" display_order="1" id="10530" max_tickets="8" min_tickets="1" pricescale_group_id="4768" public_desc="Price 1" public_synopsis="" short_public_desc="" text_color=""/>
+<pricescale code="P2" color="782AB9" desc="P2" display_order="2" id="10531" max_tickets="8" min_tickets="1" pricescale_group_id="4768" public_desc="Price 2" public_synopsis="" short_public_desc="" text_color=""/>
+</pricescales>
+<extended_defs>
+<extended_def available_as_filter="Y" code="NOAISLE" desc="NOT an Aisle" display_indicator="N" display_message="NOT an Aisle" display_message_requires_acknowledgement="false" display_order="100" extended_group_id="1221" id="3635" public_desc="NOT an Aisle" public_synopsis="" short_public_desc="" type="AISLE"/>
+<extended_def available_as_filter="N" code="NOAISLER" desc="NOT an Aisle" display_indicator="N" display_message="NOT an Aisle" display_message_requires_acknowledgement="false" display_order="100" extended_group_id="3296" id="3636" public_desc="NOT an Aisle" public_synopsis="NOT an Aisle" short_public_desc="" type="RESTRICTION"/>
+<extended_def available_as_filter="Y" code="OBSVIEW" desc="Potential Obstructed Viewing" display_indicator="v" display_message="Potential Obstructed Viewing in these seats" display_message_requires_acknowledgement="true" display_order="100" extended_group_id="2914" id="3094" public_desc="Potential Obstructed Viewing" public_synopsis="" short_public_desc="" type="RESTRICTION"/>
+<extended_def available_as_filter="Y" code="RAISLE" desc="Right Aisle" display_indicator="R" display_message="Right Aisle" display_message_requires_acknowledgement="false" display_order="100" extended_group_id="1221" id="1241" public_desc="Right Aisle" public_synopsis="" short_public_desc="" type="AISLE"/>
+<extended_def available_as_filter="Y" code="LAISLE" desc="Left Aisle" display_indicator="L" display_message="Left Aisle" display_message_requires_acknowledgement="false" display_order="100" extended_group_id="1221" id="1242" public_desc="Left Aisle" public_synopsis="" short_public_desc="" type="AISLE"/>
+</extended_defs>
+<buyer_types>
+<buyer_type buyer_type_group_id="1221" code="FULL" defaultable="true" desc="Full Price" display_indicator="f" display_order="1" full_price="false" id="2205" max_tickets="8" min_tickets="1" public_desc="Full Price" public_synopsis="" short_public_desc="" user_selectable="true"/>
+</buyer_types>
+</venue>
+<price_structure code="260221_JIM" desc="Jim Jefferies 129/89/79" display_order="100" event_id="33492" id="32100" sales_type="SINGLE" timestamp="">
+<pricescale all_in_ref_price="132.50" currency="USD" display_order="1" id="10535" ref_price="129.00">
+<buyer_type all_in_price="132.50" currency="USD" defaultable="true" display_order="1" full_price="false" id="2205" price="129.00">
+<service_charge_group amount="3.50" currency="USD" description="Per Ticket Charges" display_order="100" public_description="Per Ticket Charges" public_synopsis="" service_charge_group_id="1247" short_public_desc=""/>
+</buyer_type>
+</pricescale>
+<pricescale all_in_ref_price="112.50" currency="USD" display_order="2" id="10530" ref_price="109.00">
+<buyer_type all_in_price="112.50" currency="USD" defaultable="true" display_order="1" full_price="false" id="2205" price="109.00">
+<service_charge_group amount="3.50" currency="USD" description="Per Ticket Charges" display_order="100" public_description="Per Ticket Charges" public_synopsis="" service_charge_group_id="1247" short_public_desc=""/>
+</buyer_type>
+</pricescale>
+<pricescale all_in_ref_price="92.50" currency="USD" display_order="3" id="10531" ref_price="89.00">
+<buyer_type all_in_price="92.50" currency="USD" defaultable="true" display_order="1" full_price="false" id="2205" price="89.00">
+<service_charge_group amount="3.50" currency="USD" description="Per Ticket Charges" display_order="100" public_description="Per Ticket Charges" public_synopsis="" service_charge_group_id="1247" short_public_desc=""/>
+</buyer_type>
+</pricescale>
+<pricescale all_in_ref_price="82.50" currency="USD" display_order="4" id="10532" ref_price="79.00">
+<buyer_type all_in_price="82.50" currency="USD" defaultable="true" display_order="1" full_price="false" id="2205" price="79.00">
+<service_charge_group amount="3.50" currency="USD" description="Per Ticket Charges" display_order="100" public_description="Per Ticket Charges" public_synopsis="" service_charge_group_id="1247" short_public_desc=""/>
+</buyer_type>
+</pricescale>
+</price_structure>
+<master_config capacity="2704" code="ECSM25" desc="Event Center Small Scale after 8/2025" display_order="2" id="5689" metadata="" nav_image="/1121/25Smallsetup.png" nav_image_height="0" nav_image_width="0" nav_trim_image="" nav_trim_image_height="0" nav_trim_image_width="0" orientation="TOP" stage_desc="Stage" timestamp="6/28/2025 1:56 AM PDT">
+<section_config>
+<section code="102" desc="102" display_order="102" hover_coords="356.7881908576382,498.2428838116753,448.3639897114607,498.0004608906861,449.1215695968429,765.3641170758483,355.7578713161092,765.1216941548591" id="11046" public_desc="102" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="103" desc="103" display_order="103" hover_coords="259.0002364437973,498.00045910428815,341.3639347245311,498.00045910428815,342.1215146099133,765.3944236054938,261.27297609994406,766.6368465264829" id="11047" public_desc="103" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="104" desc="104" display_order="104" hover_coords="463.45490009752086,396.9397995986494,544.6064978051659,397.1822225196386,545.3640776905481,460.576230628201,465.2124799829031,460.5762306282011" id="11048" public_desc="104" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="105" desc="105" display_order="105" hover_coords="358.00029692941985,398.2125290492839,448.39431475168266,397.4549519702731,448.3943147516826,462.6065371578463,359.00029692941985,461.84896007883555" id="11049" public_desc="105" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="106" desc="106" display_order="106" hover_coords="258.21234801427204,399.9701114874887,342.9094250342105,398.9701114874887,342.3942652634461,464.0913883590187,259.21234801427204,464.0913883590187" id="11050" public_desc="106" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="207" desc="207" display_order="207" hover_coords="" id="11051" public_desc="207" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="206" desc="206" display_order="206" hover_coords="" id="11052" public_desc="206" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="I" desc="I" display_order="999" hover_coords="" id="11053" public_desc="I" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="205" desc="205" display_order="205" hover_coords="" id="11054" public_desc="205" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="J" desc="J" display_order="999" hover_coords="" id="11055" public_desc="J" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="204" desc="204" display_order="204" hover_coords="738.2429962276689,533.0307692067292,739.2429962276689,506.0307692067293,581.4852801246724,505.5156150487077,581.4852801246724,531.5156150487077" id="11056" public_desc="204" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="K" desc="K" display_order="999" hover_coords="" id="11057" public_desc="K" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="203" desc="203" display_order="203" hover_coords="581.0004288980509,543.7277332264496,738.0005651156652,545.5156186215037,737.7581450010474,613.7883498585362,580.7580087834332,615.5459269375469" id="11058" public_desc="203" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="202" desc="202" display_order="202" hover_coords="582.0004288980509,699.5459305103429,739.0005651156652,699.5459305103429,738.0005651156652,630.4853138782564,581.7580087834332,629.7277367992456" id="11059" public_desc="202" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="201" desc="201" display_order="201" hover_coords="735.2126766861398,739.7580540472791,736.2126766861398,710.2428998892574,581.2428600100546,712.0004769682682,581.2428600100546,739.0004769682682" id="11060" public_desc="201" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="220" desc="220" display_order="220" hover_coords="69.96982892318093,710.1822904027629,222.66690594311945,709.9398674817737,222.4244858285017,740.970175797817,69.96982892318093,742.2429070348494" id="11061" public_desc="220" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="219" desc="219" display_order="219" hover_coords="70.24255208324881,626.6974302696004,222.18204921780506,627.970161506633,220.6668894470406,698.5156239806978,70.48497219786657,698.0307781387194" id="11062" public_desc="219" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="218" desc="218" display_order="218" hover_coords="71.0001264699381,543.9701597202348,224.21236326064113,547.2428909572673,223.45478337525884,612.4853138782564,71.0001264699381,613.0004680362781" id="11063" public_desc="218" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="II" desc="II" display_order="310" hover_coords="" id="11064" public_desc="II" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="JJ" desc="JJ" display_order="320" hover_coords="" id="11065" public_desc="JJ" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="217" desc="217" display_order="217" hover_coords="69.72739231248433,503.5156132623098,70.72739231248433,532.5156132623098,224.21236875933408,533.545921578353,224.21236875933408,502.0307674203314" id="11066" public_desc="217" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="216" desc="216" display_order="216" hover_coords="" id="11067" public_desc="216" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="215" desc="215" display_order="215" hover_coords="" id="11068" public_desc="215" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="214" desc="214" display_order="214" hover_coords="" id="11069" public_desc="214" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="213" desc="213" display_order="213" hover_coords="252.242667555801,293.6973927552422,301.54572675347674,293.1822385972206,301.54572675347674,385.27316354535037,251.96992789965424,384.27316354535037" id="11070" public_desc="213" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="212" desc="212" display_order="212" hover_coords="307.7275297798083,293.72769392569353,358.81848840439534,293.4852710047043,358.81848840439534,383.81861887382337,308.7275297798083,384.06104179481247" id="11071" public_desc="212" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="211" desc="211" display_order="211" hover_coords="436.45488910013484,294.1822421700166,482.5155281831928,294.18224217001665,484.03068795395734,383.5155900391356,437.45488910013484,384.27316711814643" id="11072" public_desc="211" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="210" desc="210" display_order="210" hover_coords="494.00037940981434,293.97012220587675,543.0913380344011,293.97012220587675,544.0913380344014,383.78831591697406,496.00037940981434,383.78831591697406" id="11073" public_desc="210" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="209" desc="209" display_order="209" hover_coords="" id="11074" public_desc="209" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="208" desc="208" display_order="208" hover_coords="" id="11075" public_desc="208" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="H" desc="H" display_order="999" hover_coords="" id="11076" public_desc="H" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="G" desc="G" display_order="999" hover_coords="" id="11077" public_desc="G" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="GA1" desc="GenAdm1" display_order="500" hover_coords="" id="11078" public_desc="GenAdm1" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="GA2" desc="GenAdm2" display_order="500" hover_coords="" id="11079" public_desc="GenAdm2" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="GA3" desc="GenAdm3" display_order="500" hover_coords="" id="11080" public_desc="GenAdm3" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="GA4" desc="GenAdm4" display_order="500" hover_coords="" id="11081" public_desc="GenAdm4" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="GA5" desc="GenAdm5" display_order="500" hover_coords="" id="11082" public_desc="GenAdm5" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="101" desc="101" display_order="101" hover_coords="463.00037391112136,497.00045910428815,549.1216520772373,497.24288202527737,546.1216520772373,764.3641152894504,462.9700543695924,763.6065382104398" id="11083" public_desc="101" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="TR_L" desc="TR" display_order="300" hover_coords="" id="11101" public_desc="TR" public_synopsis="" section_public_code="" short_public_desc=""/>
+<section code="TR_R" desc="TR" display_order="300" hover_coords="" id="11102" public_desc="TR" public_synopsis="" section_public_code="" short_public_desc=""/>
+</section_config>
+<section_inventory as_of_date="Jun 28, 2025 3:04:14PM PDT" event_id="33492" hold_code_ids="1138" holdcode_id="1138">
+<section available="179" capacity="208" id="11046" max_contiguous="16">
+<pricescale available="6" id="10535" max_contiguous="6"/>
+<pricescale available="16" id="10530" max_contiguous="16"/>
+<pricescale available="157" id="10531" max_contiguous="16"/>
+</section>
+<section available="323" capacity="336" id="11047" max_contiguous="14">
+<pricescale available="70" id="10532" max_contiguous="14"/>
+<pricescale available="90" id="10535" max_contiguous="14"/>
+<pricescale available="70" id="10530" max_contiguous="14"/>
+<pricescale available="93" id="10531" max_contiguous="14"/>
+</section>
+<section available="0" capacity="0" id="11048" max_contiguous="0"/>
+<section available="0" capacity="0" id="11049" max_contiguous="0"/>
+<section available="0" capacity="0" id="11050" max_contiguous="0"/>
+<section available="0" capacity="0" id="11051" max_contiguous="0"/>
+<section available="0" capacity="0" id="11052" max_contiguous="0"/>
+<section available="0" capacity="0" id="11053" max_contiguous="0"/>
+<section available="0" capacity="0" id="11054" max_contiguous="0"/>
+<section available="0" capacity="0" id="11055" max_contiguous="0"/>
+<section available="18" capacity="20" id="11056" max_contiguous="4">
+<pricescale available="18" id="10532" max_contiguous="4"/>
+</section>
+<section available="0" capacity="0" id="11057" max_contiguous="0"/>
+<section available="100" capacity="100" id="11058" max_contiguous="10">
+<pricescale available="50" id="10532" max_contiguous="10"/>
+<pricescale available="50" id="10531" max_contiguous="10"/>
+</section>
+<section available="96" capacity="98" id="11059" max_contiguous="10">
+<pricescale available="50" id="10532" max_contiguous="10"/>
+<pricescale available="46" id="10530" max_contiguous="10"/>
+</section>
+<section available="0" capacity="0" id="11060" max_contiguous="0"/>
+<section available="0" capacity="0" id="11061" max_contiguous="0"/>
+<section available="89" capacity="100" id="11062" max_contiguous="10">
+<pricescale available="48" id="10532" max_contiguous="10"/>
+<pricescale available="41" id="10530" max_contiguous="10"/>
+</section>
+<section available="100" capacity="100" id="11063" max_contiguous="10">
+<pricescale available="50" id="10532" max_contiguous="10"/>
+<pricescale available="50" id="10531" max_contiguous="10"/>
+</section>
+<section available="0" capacity="0" id="11064" max_contiguous="0"/>
+<section available="0" capacity="0" id="11065" max_contiguous="0"/>
+<section available="20" capacity="20" id="11066" max_contiguous="4">
+<pricescale available="20" id="10532" max_contiguous="4"/>
+</section>
+<section available="0" capacity="0" id="11067" max_contiguous="0"/>
+<section available="0" capacity="0" id="11068" max_contiguous="0"/>
+<section available="0" capacity="0" id="11069" max_contiguous="0"/>
+<section available="0" capacity="0" id="11070" max_contiguous="0"/>
+<section available="0" capacity="0" id="11071" max_contiguous="0"/>
+<section available="0" capacity="0" id="11072" max_contiguous="0"/>
+<section available="0" capacity="0" id="11073" max_contiguous="0"/>
+<section available="0" capacity="0" id="11074" max_contiguous="0"/>
+<section available="0" capacity="0" id="11075" max_contiguous="0"/>
+<section available="0" capacity="0" id="11076" max_contiguous="0"/>
+<section available="0" capacity="0" id="11077" max_contiguous="0"/>
+<section available="0" capacity="0" id="11078" max_contiguous="0"/>
+<section available="0" capacity="0" id="11079" max_contiguous="0"/>
+<section available="0" capacity="0" id="11080" max_contiguous="0"/>
+<section available="0" capacity="0" id="11081" max_contiguous="0"/>
+<section available="0" capacity="0" id="11082" max_contiguous="0"/>
+<section available="304" capacity="318" id="11083" max_contiguous="14">
+<pricescale available="70" id="10532" max_contiguous="14"/>
+<pricescale available="94" id="10535" max_contiguous="14"/>
+<pricescale available="42" id="10530" max_contiguous="14"/>
+<pricescale available="98" id="10531" max_contiguous="14"/>
+</section>
+<section available="0" capacity="0" id="11101" max_contiguous="0"/>
+<section available="0" capacity="0" id="11102" max_contiguous="0"/>
+</section_inventory>
+</master_config>
+<venue_config capacity="2704" code="SMALL" desc="Standard Small" display_order="0" id="6615" nav_image="" nav_image_height="0" nav_image_width="0" nav_trim_image="" nav_trim_image_height="0" nav_trim_image_width="0" timestamp="6/28/2025 1:56 AM PDT">
+<seat_map_config hidden_seat_map_ids="11088,11082,11085" id="6056"/>
+<section_config hidden_section_ids="11074,11075,11076,11077,11078,11079,11080,11081,11082,11051,11052,11053,11054,11055,11057,11064,11065,11067,11068,11069,11101,11102"/>
+</venue_config>
+<pricescale_config code="JIMJ" desc="Jim Jefferies" display_order="5" id="10259" nav_image="" nav_image_height="0" nav_image_width="0" nav_trim_image="" nav_trim_image_height="0" nav_trim_image_width="0" timestamp="6/28/2025 1:56 AM PDT">
+<pricescale color_coords="" id="10535"/>
+<pricescale color_coords="" id="10530"/>
+<pricescale color_coords="" id="10531"/>
+<pricescale color_coords="" id="10532"/>
+</pricescale_config>
+<seatmap_config code="ECSMAL" desc="Event Center Small Scale" display_order="0" id="6056" metadata="header{color:0x000000;fontSize:20;emphasis:b;},Links{color:0x0000ff;fontSize:14;emphasis:i;}" timestamp="6/28/2025 1:56 AM PDT">
+<seatmap code="101" desc="Section 101" hotspot_coords="463,497,549,497,546,764,462,763" id="11076"/>
+<seatmap code="102" desc="Section 102" hotspot_coords="356,498,448,498,449,765,355,765" id="11077"/>
+<seatmap code="103" desc="Section 103" hotspot_coords="259,498,341,498,342,765,261,766" id="11078"/>
+<seatmap code="104" desc="Section 104" hotspot_coords="463,396,544,397,545,460,465,460" id="11079"/>
+<seatmap code="105" desc="Section 105" hotspot_coords="358,398,448,397,448,462,359,461" id="11080"/>
+<seatmap code="106" desc="Section 106" hotspot_coords="258,399,342,398,342,464,259,464" id="11081"/>
+<seatmap code="201-04" desc="Sections 201, 202, 203, 204" hotspot_coords="738,533,739,506,581,505,581,531|581,543,738,545,737,613,580,615|582,699,739,699,738,630,581,629|735,739,736,710,581,712,581,739" id="11083"/>
+<seatmap code="217-20" desc="Sections 217, 218, 219, 220" hotspot_coords="69,503,70,532,224,533,224,502|71,543,224,547,223,612,71,613|70,626,222,627,220,698,70,698|69,710,222,709,222,740,69,742" id="11084"/>
+<seatmap code="212-13" desc="Sections 212, 213" hotspot_coords="252,293,301,293,301,385,251,384|307,293,358,293,358,383,308,384" id="11086"/>
+<seatmap code="210-11" desc="Sections 210, 211" hotspot_coords="436,294,482,294,484,383,437,384|494,293,543,293,544,383,496,383" id="11087"/>
+</seatmap_config>
+<event accessibility_type="SPECIFIC_SEATS" accessible_public_synopsis="" accessible_seating_available="false" best_across_venue_type="NOT_ALLOWED" code="260221" day="21" default_sales_flow_type="MAP_SALES" desc="Jim Jefferies" display_order="100" event_date="2/21/2026 8:00 PM PST" event_date_for_calendar_context_only="false" event_date_time="2/21/2026 8:00 PM PST" event_inventory_type="INVENTORIED" event_true_type="SINGLE" guest_checkout_enabled="false" hour="20" id="33492" max_tickets="8" microprice_sales_enabled="false" min_tickets="1" minute="0" month="2" offsale_date="2026-02-21T20:00:00.000-08:00" onsale_date="2025-06-04T10:00:00.000-07:00" onsale_time_zone_abbreviation="PDT" public_asset_directory="23476a1f" public_desc="Jim Jefferies: Son of a Carpenter" public_prerendered_image="/1121/FantasySprings-Small-3d-003.svg" public_static_image_landscape="" public_static_image_portrait="" public_synopsis="Limit 8 tickets per customer.  &#13;&#10;&#13;&#10;DIGITAL DELIVERY tickets will be available three (3) days prior to show time." scattered_seats_allowed="false" seat_maps_enabled="true" sell_by_type="PRICE_SCALE_AND_SECTION" short_public_desc="" three_D_seatmap_endpoint="" three_D_seatmap_type="" view_numeric_availability_allowed="false" visible_off_date="2026-02-21T20:00:00.000-08:00" visible_on_date="2025-06-04T10:00:00.000-07:00" year="2026">
+<dateDetails date_display_class="STANDARD" date_text="" date_time="2026-02-21T20:00:00.000-08:00" date_time_text="" time_text="" time_zone_abbreviation="PST"/>
+</event>
+<metadata event_id="33492" is_micropricing_feature_enabled="false" map_sales_access="true" microprice_and_seat_map_conflict="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

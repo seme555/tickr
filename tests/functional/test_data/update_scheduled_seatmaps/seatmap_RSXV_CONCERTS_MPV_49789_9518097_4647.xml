@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:01:55.050-04:00">
+<seatmap code="K000-1" desc="SPBF, SPBG" displayOrder="600" height="0" id="4647" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="0,0" code="K601" desc="(SPBF) Press Level Booth F" height="0" id="8159" type="RESERVED" width="0">
+<rows>
+<row seats="792495,38164,3,4228,1,1|792496,38165,4,4228,1,2|792497,38166,5,4228,1,3|792498,38167,6,4228,1,4|792499,38168,7,4228,1,5|792500,38169,8,4228,1,6|792501,38170,9,4228,1,7|792502,38171,10,4228,1,8|792503,38172,11,4228,1,9|792504,38173,12,4228,1,10|792505,38174,13,4228,1,11|792506,38175,14,4228,1,12|792507,38176,15,4228,1,13|792508,38177,16,4228,1,14|792509,38178,17,4228,1,15|792510,38179,18,4228,1,16|792511,38180,19,4228,1,17|792512,38181,20,4228,1,18|792513,38182,21,4228,1,19|792514,38183,22,4228,1,20" y_cell_coord="3"/>
+</rows>
+</layout>
+<layout cell_coord="0,63" code="K602" desc="(SPBG) Press Level Booth G" height="0" id="8160" type="RESERVED" width="0">
+<rows>
+<row seats="792515,38184,3,3734,1,1|792516,38185,4,3734,1,2|792517,38186,5,3734,1,3|792518,38187,6,3734,1,4|792519,38188,7,3734,1,5|792520,38189,8,3734,1,6|792521,38190,9,3734,1,7|792522,38191,10,3734,1,8|792523,38192,11,3734,1,9|792524,38193,12,3734,1,10|792525,38194,13,3734,1,11|792526,38195,14,3734,1,12|792527,38196,15,3734,1,13|792528,38197,16,3734,1,14|792529,38198,17,3734,1,15|792530,38199,18,3734,1,16|792531,38200,19,3734,1,17|792532,38201,20,3734,1,18|792533,38202,21,3734,1,19|792534,38203,22,3734,1,20" y_cell_coord="3"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="185,38" enabled="true" id="144978" image_path="" metadata="" text="PRESS BOX SUITE - BOOTH F" type="TEXT"/>
+<trim coord="45,203" enabled="true" id="144979" image_path="" metadata="" target_seat_map_id="4600" text="To LEGENDS SUITE R1" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="254,244" enabled="true" id="144980" image_path="" metadata="" target_seat_map_id="4636" text="To LANSDOWNE PAVILION" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="89,246" enabled="true" id="144981" image_path="" metadata="" target_seat_map_id="4618" text="To RF ROOF DECK PERCH" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="206,203" enabled="true" id="144982" image_path="" metadata="" target_seat_map_id="4599" text="To DELL TECH BOARDROOM" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="383,203" enabled="true" id="144983" image_path="" metadata="" target_seat_map_id="4612" text="To SUITE L24" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="182,103" enabled="true" id="144984" image_path="" metadata="" text="PRESS BOX SUITE - BOOTH G" type="TEXT"/>
+</trims>
+<section_config>
+<section id="3734" mask="38184-38203"/>
+<section id="4228" mask="38164-38183"/>
+</section_config>
+<venue_config mask="38164-38203" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="105.00" currency="USD" display_order="1" id="4516" mask="38164-38203" ref_price="72.25"/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2363">
+<extended_def id="1228" mask="38164-38203"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="38164-38203"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

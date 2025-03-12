@@ -1,0 +1,35 @@
+[
+  {
+    "id": 9518097,
+    "perfTypeCode": "SNG",
+    "description": "Thomas Rhett",
+    "eventId": "15088",
+    "perfEndDate": "Sat Jul 19 2025 17:30:00 GMT-0400 (EDT)",
+    "venueDescription": "FENWAY PARK, Boston, MA",
+    "address": "4 Jersey Street",
+    "postalCode": "02215",
+    "countryCode": "USA",
+    "promotionText": "",
+    "onsaleDate": "Fri Jan 17 2025 10:00:00 GMT-0500 (EST)",
+    "offsaleDate": "Sat Jul 19 2025 19:30:00 GMT-0400 (EDT)",
+    "onsaleFlag": true,
+    "soldoutFlag": false,
+    "timezoneCode": "America/New_York",
+    "informationPhone": "1-877-RED-SOX9",
+    "boxOfficePhone": "1-877-RED-SOX9",
+    "ticketingServicePhone": "1-877-RED-SOX9",
+    "websiteUrl": "http://boston.redsox.mlb.com/bos/ballpark/index.jsp?partnerId=A2K36HL41-24",
+    "shortPublicDescription": "",
+    "publicSynopsis": "",
+    "dateDetails": {
+      "dateTime": "2025-07-19T17:30-04:00",
+      "timeZoneAbbreviation": "EDT",
+      "dateDisplayClass": "STANDARD",
+      "dateTimeText": "",
+      "dateText": "",
+      "timeText": "",
+      "onsaleDate8601": "2025-01-17T10:00-05:00",
+      "offsaleDate8601": "2025-07-19T19:30-04:00"
+    }
+  }
+]

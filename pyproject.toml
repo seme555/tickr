@@ -1,0 +1,57 @@
+[project]
+name = "tickr-core"
+version = "0.1.0"
+description = "Advanced event ticketing system for cross-listing tickets across secondary markets"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hishel>=0.1.1",
+    "pytest-integration>=0.2.3",
+    "pytest>=8.3.5",
+    "typer>=0.15.2",
+    "pretty-errors>=1.2.25",
+    "pytest-sugar>=1.0.0",
+    "setuptools>=75.8.2",
+    "pytest-httpx>=0.35.0",
+    "python-dotenv>=1.0.1",
+    "diskcache>=5.6.3",
+    "graphviz>=0.20.3",
+    "pytest-mock>=3.14.0",
+    "pandas>=2.2.3",
+    "openpyxl>=3.1.5",
+    "sqlalchemy>=2.0.39",
+    "requests>=2.32.3",
+    "zyte-api>=0.7.0",
+    "psycopg2-binary>=2.9.10",
+    "alembic>=1.16.1",
+]
+
+[dependency-groups]
+dev = [
+    "pretty-errors>=1.2.25",
+    "pytest-asyncio>=0.26.0",
+    "pytest-integration>=0.2.3",
+]
+
+[project.scripts]
+tickr = "tickr.cli:app"
+
+[tool.setuptools]
+py-modules = ["tickr"]
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 100
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-x"
+filterwarnings = ["ignore:.*support Decimal objects natively.*"]
+markers = [
+    "unit: mark a test as a unit test",
+    "workflow: mark a test as a workflow test",
+    "integration_test: mark a test as an integration test",
+]

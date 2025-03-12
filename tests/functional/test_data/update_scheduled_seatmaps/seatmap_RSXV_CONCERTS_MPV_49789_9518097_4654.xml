@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:02:36.300-04:00">
+<seatmap code="M012-1" desc="M6-M10" displayOrder="675" height="0" id="4654" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="-20,0" code="M6" desc="Seat Layout #M6" height="0" id="8004" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="240,0" code="M7" desc="Seat Layout #M7" height="0" id="8005" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="440,0" code="M8" desc="Seat Layout #M8" height="0" id="8006" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="640,0" code="M9" desc="Seat Layout #M9" height="0" id="8007" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="860,0" code="M10" desc="Seat Layout #M10" height="0" id="8008" type="RESERVED" width="0">
+<rows/>
+</layout>
+</layouts>
+<trims>
+<trim coord="443,9" enabled="true" id="145027" image_path="" metadata="" text="GREEN MONSTER - DRINKRAIL/BARSTOOL SEATING - ROWS 1-3" type="TEXT"/>
+<trim coord="21,66" enabled="true" id="145028" image_path="" metadata="" text="3" type="TEXT"/>
+<trim coord="20,88" enabled="true" id="145029" image_path="" metadata="" text="2" type="TEXT"/>
+<trim coord="20,108" enabled="true" id="145030" image_path="" metadata="" text="1" type="TEXT"/>
+<trim coord="140,26" enabled="true" id="145031" image_path="" metadata="" text="M6" type="TEXT"/>
+<trim coord="393,45" enabled="true" id="145032" image_path="" metadata="" text="M7" type="TEXT"/>
+<trim coord="590,45" enabled="true" id="145033" image_path="" metadata="" text="M8" type="TEXT"/>
+<trim coord="790,45" enabled="true" id="145034" image_path="" metadata="" text="M9" type="TEXT"/>
+<trim coord="1010,46" enabled="true" id="145035" image_path="" metadata="" text="M10" type="TEXT"/>
+<trim coord="415,26" enabled="true" id="145036" image_path="" metadata="" text="&lt; WALKWAY AND GM STANDING ROOM PATRONS ALONG DRINKRAIL &gt;" type="TEXT"/>
+<trim coord="5,6" enabled="true" id="145037" image_path="" metadata="" target_seat_map_id="4655" text="To M5" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="1080,5" enabled="true" id="145038" image_path="" metadata="" target_seat_map_id="4595" text="To L34 Bleachers" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="67,46" enabled="true" id="145039" image_path="" metadata="" text="w                   w    w                     w" type="TEXT"/>
+<trim coord="159,21" enabled="true" id="145040" image_path="assets/images/seatMapImages/ADArestroom.gif" metadata=",null" text="" type="SYMBOL"/>
+<trim coord="893,69" enabled="true" id="145041" image_path="" metadata="" text="LIGHT" type="TEXT"/>
+<trim coord="890,87" enabled="true" id="145042" image_path="" metadata="" text="TOWER" type="TEXT"/>
+</trims>
+<section_config>
+<section id="3813" mask="29122-29148"/>
+<section id="3821" mask="29096-29121"/>
+<section id="3823" mask="29044-29069"/>
+<section id="3816" mask="29070-29095"/>
+<section id="3810" mask="29010-29043"/>
+</section_config>
+<venue_config mask="" timestamp="6/28/2025 3:37 AM EDT">
+<trim enabled="false" id="145041"/>
+<trim enabled="false" id="145042"/>
+</venue_config>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale currency="" display_order="1" id="4534" mask="29010-29148" ref_price=""/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1234" mask="29010|29014-29015|29019"/>
+<extended_def id="1236" mask="29011-29013|29016-29018"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1227" mask="29044-29148"/>
+<extended_def id="1229" mask="29010-29043"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask=""/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

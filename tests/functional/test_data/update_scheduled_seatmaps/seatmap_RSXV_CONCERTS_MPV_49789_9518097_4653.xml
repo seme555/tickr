@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:01:55.058-04:00">
+<seatmap code="K006-2" desc="SK5, SK6" displayOrder="606" height="0" id="4653" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="20,21" code="K616" desc="(SK5) Pavilion Suite K5" height="0" id="8170" type="RESERVED" width="0">
+<rows>
+<row seats="792765,38434,4,3756,1,25|792766,38435,5,3756,1,26|792767,38436,6,3756,1,27|792768,38437,7,3756,1,28|792769,38438,8,3756,1,29|792770,38439,9,3756,1,30" y_cell_coord="2"/>
+<row seats="792771,38440,2,3756,1,17|792772,38441,3,3756,1,18|792773,38442,4,3756,1,19|792774,38443,5,3756,1,20|792775,38444,6,3756,1,21|792776,38445,7,3756,1,22|792777,38446,8,3756,1,23|792778,38447,9,3756,1,24" y_cell_coord="3"/>
+<row seats="792779,38448,2,3756,1,9|792780,38449,3,3756,1,10|792781,38450,4,3756,1,11|792782,38451,5,3756,1,12|792783,38452,6,3756,1,13|792784,38453,7,3756,1,14|792785,38454,8,3756,1,15|792786,38455,9,3756,1,16" y_cell_coord="4"/>
+<row seats="792787,38456,2,3756,1,1|792788,38457,3,3756,1,2|792789,38458,4,3756,1,3|792790,38459,5,3756,1,4|792791,38460,6,3756,1,5|792792,38461,7,3756,1,6|792793,38462,8,3756,1,7|792794,38463,9,3756,1,8" y_cell_coord="5"/>
+</rows>
+</layout>
+<layout cell_coord="220,42" code="K618" desc="(SK6) Pavilion Suite K6" height="0" id="8172" type="RESERVED" width="0">
+<rows>
+<row seats="792825,38494,2,3753,1,25|792826,38495,3,3753,1,26|792827,38496,4,3753,1,27|792828,38497,5,3753,1,28|792829,38498,6,3753,1,29|792830,38499,7,3753,1,30" y_cell_coord="1"/>
+<row seats="792831,38500,2,3753,1,17|792832,38501,3,3753,1,18|792833,38502,4,3753,1,19|792834,38503,5,3753,1,20|792835,38504,6,3753,1,21|792836,38505,7,3753,1,22|792837,38506,8,3753,1,23|792838,38507,9,3753,1,24" y_cell_coord="2"/>
+<row seats="792839,38508,2,3753,1,9|792840,38509,3,3753,1,10|792841,38510,4,3753,1,11|792842,38511,5,3753,1,12|792843,38512,6,3753,1,13|792844,38513,7,3753,1,14|792845,38514,8,3753,1,15|792846,38515,9,3753,1,16" y_cell_coord="3"/>
+<row seats="792847,38516,2,3753,1,1|792848,38517,3,3753,1,2|792849,38518,4,3753,1,3|792850,38519,5,3753,1,4|792851,38520,6,3753,1,5|792852,38521,7,3753,1,6|792853,38522,8,3753,1,7|792854,38523,9,3753,1,8" y_cell_coord="4"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="65,44" enabled="true" id="145021" image_path="" metadata="" text="PAVILION LEVEL SUITE SK5" type="TEXT"/>
+<trim coord="268,44" enabled="true" id="145022" image_path="" metadata="" text="PAVILION LEVEL SUITE SK6" type="TEXT"/>
+<trim coord="6,5" enabled="true" id="145023" image_path="" metadata="" target_seat_map_id="4651" text="To SUITES SK3-SK4" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="7,172" enabled="true" id="145024" image_path="" metadata="" target_seat_map_id="4646" text="To PB14" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="404,172" enabled="true" id="145025" image_path="" metadata="" target_seat_map_id="4634" text="To PR16" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="268,5" enabled="true" id="145026" image_path="" metadata="" target_seat_map_id="4652" text="Loop to Right Field Pavilion Suites" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3753" mask="38494-38523"/>
+<section id="3756" mask="38434-38463"/>
+</section_config>
+<venue_config mask="38434-38463|38494-38523" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="105.00" currency="USD" display_order="1" id="4516" mask="38434-38463|38494-38523" ref_price="72.25"/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1234" mask="38439|38499"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1229" mask="38434-38463|38494-38523"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="38434-38463|38494-38523"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

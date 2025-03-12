@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:01:50.038-04:00">
+<seatmap code="J005-1" desc="PB11" displayOrder="511" height="0" id="4643" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="0,0" code="J511" desc="(PB11) Pavilion Box 11" height="0" id="8151" type="RESERVED" width="0">
+<rows>
+<row seats="791464,37133,3,3826,C,1|791465,37134,4,3826,C,2|791466,37135,5,3826,C,3|791467,37136,6,3826,C,4|791468,37137,7,3826,C,5|791469,37138,8,3826,C,6|791470,37139,9,3826,C,7|791471,37140,10,3826,C,8|791472,37141,11,3826,C,9|791473,37142,12,3826,C,10|791474,37143,13,3826,C,11|791475,37144,14,3826,C,12|791476,37145,15,3826,C,13|791477,37146,16,3826,C,14|791478,37147,17,3826,C,15|791479,37148,18,3826,C,16|791480,37149,19,3826,C,17|791481,37150,20,3826,C,18|791482,37151,21,3826,C,19|791483,37152,22,3826,C,20|791484,37153,23,3826,C,21|791485,37154,24,3826,C,22|791486,37155,25,3826,C,23|791487,37156,26,3826,C,24" y_cell_coord="3"/>
+<row seats="791488,37157,4,3826,B,1|791489,37158,5,3826,B,2|791490,37159,6,3826,B,3|791491,37160,7,3826,B,4|791492,37161,8,3826,B,5|791493,37162,9,3826,B,6|791494,37163,10,3826,B,7|791495,37164,11,3826,B,8|791496,37165,12,3826,B,9|791497,37166,13,3826,B,10|791498,37167,14,3826,B,11|791499,37168,15,3826,B,12|791500,37169,16,3826,B,13|791501,37170,17,3826,B,14|791502,37171,18,3826,B,15|791503,37172,19,3826,B,16|791504,37173,20,3826,B,17|791505,37174,21,3826,B,18|791506,37175,22,3826,B,19|791507,37176,23,3826,B,20|791508,37177,24,3826,B,21|791509,37178,25,3826,B,22" y_cell_coord="4"/>
+<row seats="791510,37179,5,3826,A,1|791511,37180,6,3826,A,2|791512,37181,7,3826,A,3|791513,37182,8,3826,A,4|791514,37183,9,3826,A,5|791515,37184,10,3826,A,6|791516,37185,11,3826,A,7|791517,37186,12,3826,A,8|791518,37187,13,3826,A,9|791519,37188,14,3826,A,10|791520,37189,15,3826,A,11|791521,37190,16,3826,A,12|791522,37191,17,3826,A,13|791523,37192,18,3826,A,14|791524,37193,19,3826,A,15|791525,37194,20,3826,A,16|791526,37195,21,3826,A,17|791527,37196,22,3826,A,18|791528,37197,23,3826,A,19|791529,37198,24,3826,A,20|791530,37199,25,3826,A,21" y_cell_coord="5"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="25,68" enabled="true" id="144946" image_path="" metadata="" text="C" type="TEXT"/>
+<trim coord="25,91" enabled="true" id="144947" image_path="" metadata="" text="B" type="TEXT"/>
+<trim coord="26,112" enabled="true" id="144948" image_path="" metadata="" text="A" type="TEXT"/>
+<trim coord="185,32" enabled="true" id="144949" image_path="" metadata="" text="AURA PAVILION BOX - FIRST BASE - PB11" type="TEXT"/>
+<trim coord="6,5" enabled="true" id="144950" image_path="" metadata="" target_seat_map_id="4645" text="To PB13" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="524,7" enabled="true" id="144951" image_path="" metadata="" target_seat_map_id="4641" text="To PB09" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="5,152" enabled="true" id="144952" image_path="" metadata="" target_seat_map_id="4629" text="To AP11" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="522,151" enabled="true" id="144953" image_path="" metadata="" target_seat_map_id="4627" text="To AP09" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3826" mask="37133-37199"/>
+</section_config>
+<venue_config mask="37133-37199" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="71.75" currency="USD" display_order="1" id="4517" mask="37157-37160|37175-37182|37196-37199" ref_price="42.25"/>
+<pricescale all_in_ref_price="71.75" currency="USD" display_order="2" id="4518" mask="37133-37156|37161-37174|37183-37195" ref_price="42.25"/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2363">
+<extended_def id="1228" mask="37133-37199"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="37133-37199"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

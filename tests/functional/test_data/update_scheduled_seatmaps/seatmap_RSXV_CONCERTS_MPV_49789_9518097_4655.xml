@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:02:00.375-04:00">
+<seatmap code="M010-1" desc="M1-M5" displayOrder="675" height="0" id="4655" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="0,0" code="M1" desc="Seat Layout #M1" height="0" id="7999" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="200,0" code="M2" desc="Seat Layout #M2" height="0" id="8000" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="420,0" code="M3" desc="Seat Layout #M3" height="0" id="8001" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="620,0" code="M4" desc="Seat Layout #M4" height="0" id="8002" type="RESERVED" width="0">
+<rows/>
+</layout>
+<layout cell_coord="820,0" code="M5" desc="Seat Layout #M5" height="0" id="8003" type="RESERVED" width="0">
+<rows/>
+</layout>
+</layouts>
+<trims>
+<trim coord="129,43" enabled="true" id="145043" image_path="" metadata="" text="M1" type="TEXT"/>
+<trim coord="25,65" enabled="true" id="145044" image_path="" metadata="" text="3" type="TEXT"/>
+<trim coord="25,86" enabled="true" id="145045" image_path="" metadata="" text="2" type="TEXT"/>
+<trim coord="25,107" enabled="true" id="145046" image_path="" metadata="" text="1" type="TEXT"/>
+<trim coord="330,45" enabled="true" id="145047" image_path="" metadata="" text="M2" type="TEXT"/>
+<trim coord="551,45" enabled="true" id="145048" image_path="" metadata="" text="M3" type="TEXT"/>
+<trim coord="750,45" enabled="true" id="145049" image_path="" metadata="" text="M4" type="TEXT"/>
+<trim coord="951,45" enabled="true" id="145050" image_path="" metadata="" text="M5" type="TEXT"/>
+<trim coord="421,8" enabled="true" id="145051" image_path="" metadata="" text="GREEN MONSTER - DRINKRAIL/BARSTOOL SEATING - ROWS 1-3" type="TEXT"/>
+<trim coord="398,24" enabled="true" id="145052" image_path="" metadata="" text="&lt; WALKWAY AND GM STANDING ROOM PATRONS ALONG DRINKRAIL &gt;" type="TEXT"/>
+<trim coord="5,153" enabled="true" id="145053" image_path="" metadata="" target_seat_map_id="4578" text="To G33" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="1054,6" enabled="true" id="145054" image_path="" metadata="" target_seat_map_id="4654" text="To M6" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="431,69" enabled="true" id="145055" image_path="" metadata="" text="LIGHT " type="TEXT"/>
+<trim coord="428,88" enabled="true" id="145056" image_path="" metadata="" text="TOWER" type="TEXT"/>
+<trim coord="6,5" enabled="true" id="145057" image_path="" metadata="" target_seat_map_id="4636" text="To PR20" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3809" mask="28984-29009"/>
+<section id="3811" mask="28932-28957"/>
+<section id="3808" mask="28880-28905"/>
+<section id="3814" mask="28906-28931"/>
+<section id="3871" mask="28958-28983"/>
+</section_config>
+<venue_config mask="" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale currency="" display_order="1" id="4534" mask="28880-29009" ref_price=""/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2363">
+<extended_def id="1229" mask="28880-29009"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask=""/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

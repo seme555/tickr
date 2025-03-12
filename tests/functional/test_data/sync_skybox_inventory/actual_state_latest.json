@@ -1,0 +1,4492 @@
+{
+  "events": [
+    {
+      "tickets_event_id": 32938,
+      "name": "Banda Corona Del Rey",
+      "status": "active",
+      "skybox_event_id": 5580550,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33365,
+      "name": "Dustin Lynch",
+      "status": "active",
+      "skybox_event_id": 5700006,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33502,
+      "name": "Golden Boy Fight Night XVI - Ages 5+",
+      "status": "scheduled",
+      "skybox_event_id": null,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 30600,
+      "name": "Los Dos Carnales",
+      "status": "active",
+      "skybox_event_id": 5368571,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 32995,
+      "name": "Alicia Villarreal",
+      "status": "active",
+      "skybox_event_id": 5611112,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33424,
+      "name": "Public Enemy",
+      "status": "active",
+      "skybox_event_id": 5758749,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33434,
+      "name": "Foreigner",
+      "status": "active",
+      "skybox_event_id": 5814849,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33379,
+      "name": "Kool and the Gang",
+      "status": "active",
+      "skybox_event_id": 5732197,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33388,
+      "name": "An Evening with Boz Scaggs: Rhythm Review 2025",
+      "status": "active",
+      "skybox_event_id": 5746740,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33505,
+      "name": "Intocable",
+      "status": "active",
+      "skybox_event_id": 5797416,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33484,
+      "name": "Jeff Dunham: Artificial Intelligence",
+      "status": "active",
+      "skybox_event_id": 5787441,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33347,
+      "name": "Daryl Hall with Special Guest Glenn Tilbrook",
+      "status": "active",
+      "skybox_event_id": 5715016,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 32994,
+      "name": "Pedro Fernandez - Ave Fenix Tour",
+      "status": "active",
+      "skybox_event_id": 5610270,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33346,
+      "name": "Sebastian Maniscalco: It Ain't Right Tour 2025",
+      "status": "active",
+      "skybox_event_id": 5713396,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33436,
+      "name": "Midland",
+      "status": "scheduled",
+      "skybox_event_id": null,
+      "venue_id": 1
+    },
+    {
+      "tickets_event_id": 33492,
+      "name": "Jim Jefferies: Son of a Carpenter",
+      "status": "active",
+      "skybox_event_id": 5217305,
+      "venue_id": 2
+    },
+    {
+      "tickets_event_id": 33402,
+      "name": "Il Divo by Candlelight",
+      "status": "active",
+      "skybox_event_id": 5757092,
+      "venue_id": 2
+    },
+    {
+      "tickets_event_id": 15088,
+      "name": "Thomas Rhett",
+      "status": "active",
+      "skybox_event_id": 5486509,
+      "venue_id": 3
+    }
+  ],
+  "venues": [
+    {
+      "tickets_venue_id": 3846,
+      "skybox_venue_id": 3785,
+      "code": "EVCNT_24",
+      "name": "Fantasy Springs Resort Casino Special Events Center"
+    },
+    {
+      "tickets_venue_id": 6596,
+      "skybox_venue_id": 3785,
+      "code": "EVCNT_25",
+      "name": "25 Fantasy Springs Resort Casino Special Events Center"
+    },
+    {
+      "tickets_venue_id": 2622,
+      "skybox_venue_id": 551,
+      "code": "FENWAYLVN",
+      "name": "Fenway Park (Concert)"
+    }
+  ],
+  "seat_packs": [
+    {
+      "inventory_id": 742414126,
+      "event_id": 1,
+      "section_id": 1,
+      "skybox_PO": 317360725,
+      "skybox_line": 948386413,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742395370,
+      "event_id": 2,
+      "section_id": 14,
+      "skybox_PO": 317353146,
+      "skybox_line": 948362405,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743096465,
+      "event_id": 18,
+      "section_id": 189,
+      "skybox_PO": 318036097,
+      "skybox_line": 949742795,
+      "list_price": 223.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743096469,
+      "event_id": 18,
+      "section_id": 232,
+      "skybox_PO": 318036101,
+      "skybox_line": 949742805,
+      "list_price": 192.16,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 743333813,
+      "event_id": 18,
+      "section_id": 180,
+      "skybox_PO": 318220247,
+      "skybox_line": 950138299,
+      "list_price": 256.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333841,
+      "event_id": 18,
+      "section_id": 182,
+      "skybox_PO": 318220273,
+      "skybox_line": 950138363,
+      "list_price": 256.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333852,
+      "event_id": 18,
+      "section_id": 183,
+      "skybox_PO": 318220295,
+      "skybox_line": 950138403,
+      "list_price": 256.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333936,
+      "event_id": 18,
+      "section_id": 185,
+      "skybox_PO": 318220348,
+      "skybox_line": 950138528,
+      "list_price": 223.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333972,
+      "event_id": 18,
+      "section_id": 186,
+      "skybox_PO": 318220389,
+      "skybox_line": 950138591,
+      "list_price": 256.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333997,
+      "event_id": 18,
+      "section_id": 233,
+      "skybox_PO": 318220431,
+      "skybox_line": 950138652,
+      "list_price": 223.78,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 743334046,
+      "event_id": 18,
+      "section_id": 199,
+      "skybox_PO": 318220502,
+      "skybox_line": 950138758,
+      "list_price": 177.03,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 743334074,
+      "event_id": 18,
+      "section_id": 204,
+      "skybox_PO": 318220531,
+      "skybox_line": 950138813,
+      "list_price": 192.16,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 743334115,
+      "event_id": 18,
+      "section_id": 206,
+      "skybox_PO": 318220578,
+      "skybox_line": 950138893,
+      "list_price": 177.03,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743334129,
+      "event_id": 18,
+      "section_id": 207,
+      "skybox_PO": 318220605,
+      "skybox_line": 950138924,
+      "list_price": 192.16,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 1
+    },
+    {
+      "inventory_id": 743334215,
+      "event_id": 18,
+      "section_id": 225,
+      "skybox_PO": 318220747,
+      "skybox_line": 950139145,
+      "list_price": 192.16,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742309095,
+      "event_id": 4,
+      "section_id": 41,
+      "skybox_PO": 317289662,
+      "skybox_line": 948219349,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743054926,
+      "event_id": 5,
+      "section_id": 51,
+      "skybox_PO": 318008744,
+      "skybox_line": 949678371,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743054938,
+      "event_id": 5,
+      "section_id": 54,
+      "skybox_PO": 318008752,
+      "skybox_line": 949678390,
+      "list_price": 107.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743054940,
+      "event_id": 5,
+      "section_id": 55,
+      "skybox_PO": 318008755,
+      "skybox_line": 949678394,
+      "list_price": 96.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743054959,
+      "event_id": 5,
+      "section_id": 58,
+      "skybox_PO": 318008769,
+      "skybox_line": 949678420,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742423175,
+      "event_id": 6,
+      "section_id": 60,
+      "skybox_PO": 317363688,
+      "skybox_line": 948397375,
+      "list_price": 209.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742423219,
+      "event_id": 6,
+      "section_id": 65,
+      "skybox_PO": 317363712,
+      "skybox_line": 948397441,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742422920,
+      "event_id": 7,
+      "section_id": 68,
+      "skybox_PO": 317363578,
+      "skybox_line": 948397080,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742422932,
+      "event_id": 7,
+      "section_id": 68,
+      "skybox_PO": 317363579,
+      "skybox_line": 948397091,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742422947,
+      "event_id": 7,
+      "section_id": 69,
+      "skybox_PO": 317363587,
+      "skybox_line": 948397111,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742422948,
+      "event_id": 7,
+      "section_id": 69,
+      "skybox_PO": 317363588,
+      "skybox_line": 948397113,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742422960,
+      "event_id": 7,
+      "section_id": 69,
+      "skybox_PO": 317363591,
+      "skybox_line": 948397129,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742422970,
+      "event_id": 7,
+      "section_id": 69,
+      "skybox_PO": 317363596,
+      "skybox_line": 948397142,
+      "list_price": 209.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742422989,
+      "event_id": 7,
+      "section_id": 70,
+      "skybox_PO": 317363602,
+      "skybox_line": 948397166,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742422995,
+      "event_id": 7,
+      "section_id": 71,
+      "skybox_PO": 317363603,
+      "skybox_line": 948397170,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742422998,
+      "event_id": 7,
+      "section_id": 71,
+      "skybox_PO": 317363605,
+      "skybox_line": 948397174,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 1
+    },
+    {
+      "inventory_id": 742423008,
+      "event_id": 7,
+      "section_id": 71,
+      "skybox_PO": 317363611,
+      "skybox_line": 948397185,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742423026,
+      "event_id": 7,
+      "section_id": 72,
+      "skybox_PO": 317363616,
+      "skybox_line": 948397203,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742423051,
+      "event_id": 7,
+      "section_id": 72,
+      "skybox_PO": 317363618,
+      "skybox_line": 948397225,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742423058,
+      "event_id": 7,
+      "section_id": 73,
+      "skybox_PO": 317363621,
+      "skybox_line": 948397235,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742423071,
+      "event_id": 7,
+      "section_id": 73,
+      "skybox_PO": 317363627,
+      "skybox_line": 948397251,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 742423076,
+      "event_id": 7,
+      "section_id": 73,
+      "skybox_PO": 317363630,
+      "skybox_line": 948397255,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742423090,
+      "event_id": 7,
+      "section_id": 74,
+      "skybox_PO": 317363637,
+      "skybox_line": 948397272,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742423104,
+      "event_id": 7,
+      "section_id": 74,
+      "skybox_PO": 317363644,
+      "skybox_line": 948397288,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 742423108,
+      "event_id": 7,
+      "section_id": 75,
+      "skybox_PO": 317363647,
+      "skybox_line": 948397294,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742423123,
+      "event_id": 7,
+      "section_id": 76,
+      "skybox_PO": 317363657,
+      "skybox_line": 948397308,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742423124,
+      "event_id": 7,
+      "section_id": 76,
+      "skybox_PO": 317363658,
+      "skybox_line": 948397310,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 742423140,
+      "event_id": 7,
+      "section_id": 76,
+      "skybox_PO": 317363664,
+      "skybox_line": 948397323,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 1
+    },
+    {
+      "inventory_id": 742423141,
+      "event_id": 7,
+      "section_id": 76,
+      "skybox_PO": 317363666,
+      "skybox_line": 948397325,
+      "list_price": 209.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171486,
+      "event_id": 8,
+      "section_id": 77,
+      "skybox_PO": 313423262,
+      "skybox_line": 939272102,
+      "list_price": 118.25,
+      "broadcast": true,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171490,
+      "event_id": 8,
+      "section_id": 78,
+      "skybox_PO": 313423265,
+      "skybox_line": 939272106,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171491,
+      "event_id": 8,
+      "section_id": 78,
+      "skybox_PO": 313423266,
+      "skybox_line": 939272107,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171494,
+      "event_id": 8,
+      "section_id": 79,
+      "skybox_PO": 313423269,
+      "skybox_line": 939272110,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171495,
+      "event_id": 8,
+      "section_id": 80,
+      "skybox_PO": 313423270,
+      "skybox_line": 939272111,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171496,
+      "event_id": 8,
+      "section_id": 80,
+      "skybox_PO": 313423271,
+      "skybox_line": 939272112,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171500,
+      "event_id": 8,
+      "section_id": 82,
+      "skybox_PO": 313423275,
+      "skybox_line": 939272119,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171501,
+      "event_id": 8,
+      "section_id": 83,
+      "skybox_PO": 313423276,
+      "skybox_line": 939272122,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171502,
+      "event_id": 8,
+      "section_id": 83,
+      "skybox_PO": 313423277,
+      "skybox_line": 939272124,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171503,
+      "event_id": 8,
+      "section_id": 84,
+      "skybox_PO": 313423278,
+      "skybox_line": 939272126,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171504,
+      "event_id": 8,
+      "section_id": 85,
+      "skybox_PO": 313423279,
+      "skybox_line": 939272127,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171505,
+      "event_id": 8,
+      "section_id": 85,
+      "skybox_PO": 313423280,
+      "skybox_line": 939272128,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308766,
+      "event_id": 8,
+      "section_id": 77,
+      "skybox_PO": 313423263,
+      "skybox_line": 948218884,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308769,
+      "event_id": 8,
+      "section_id": 78,
+      "skybox_PO": 313423268,
+      "skybox_line": 948218887,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308773,
+      "event_id": 8,
+      "section_id": 81,
+      "skybox_PO": 313423272,
+      "skybox_line": 948218895,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308779,
+      "event_id": 8,
+      "section_id": 82,
+      "skybox_PO": 313423274,
+      "skybox_line": 948218902,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333191,
+      "event_id": 8,
+      "section_id": 85,
+      "skybox_PO": 313423281,
+      "skybox_line": 950137365,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333200,
+      "event_id": 8,
+      "section_id": 81,
+      "skybox_PO": 313423273,
+      "skybox_line": 950137371,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171509,
+      "event_id": 9,
+      "section_id": 86,
+      "skybox_PO": 313423283,
+      "skybox_line": 939272132,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171511,
+      "event_id": 9,
+      "section_id": 87,
+      "skybox_PO": 313423285,
+      "skybox_line": 939272134,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171512,
+      "event_id": 9,
+      "section_id": 87,
+      "skybox_PO": 313423286,
+      "skybox_line": 939272135,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 737171514,
+      "event_id": 9,
+      "section_id": 87,
+      "skybox_PO": 313423288,
+      "skybox_line": 939272137,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171515,
+      "event_id": 9,
+      "section_id": 88,
+      "skybox_PO": 313423289,
+      "skybox_line": 939272138,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171517,
+      "event_id": 9,
+      "section_id": 90,
+      "skybox_PO": 313423291,
+      "skybox_line": 939272141,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171518,
+      "event_id": 9,
+      "section_id": 91,
+      "skybox_PO": 313423292,
+      "skybox_line": 939272142,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171520,
+      "event_id": 9,
+      "section_id": 92,
+      "skybox_PO": 313423293,
+      "skybox_line": 939272143,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171522,
+      "event_id": 9,
+      "section_id": 93,
+      "skybox_PO": 313423294,
+      "skybox_line": 939272144,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 737171524,
+      "event_id": 9,
+      "section_id": 94,
+      "skybox_PO": 313423296,
+      "skybox_line": 939272146,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171525,
+      "event_id": 9,
+      "section_id": 94,
+      "skybox_PO": 313423297,
+      "skybox_line": 939272148,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308796,
+      "event_id": 9,
+      "section_id": 89,
+      "skybox_PO": 313423290,
+      "skybox_line": 948218927,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742308801,
+      "event_id": 9,
+      "section_id": 94,
+      "skybox_PO": 313423295,
+      "skybox_line": 948218933,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 742781421,
+      "event_id": 9,
+      "section_id": 86,
+      "skybox_PO": 313423282,
+      "skybox_line": 949063319,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 743875409,
+      "event_id": 9,
+      "section_id": 87,
+      "skybox_PO": 313423287,
+      "skybox_line": 950963879,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161311,
+      "event_id": 10,
+      "section_id": 95,
+      "skybox_PO": 316543553,
+      "skybox_line": 946363123,
+      "list_price": 129.25,
+      "broadcast": true,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161312,
+      "event_id": 10,
+      "section_id": 95,
+      "skybox_PO": 316543556,
+      "skybox_line": 946363128,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161331,
+      "event_id": 10,
+      "section_id": 96,
+      "skybox_PO": 316543564,
+      "skybox_line": 946363153,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161334,
+      "event_id": 10,
+      "section_id": 96,
+      "skybox_PO": 316543567,
+      "skybox_line": 946363157,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161345,
+      "event_id": 10,
+      "section_id": 98,
+      "skybox_PO": 316543588,
+      "skybox_line": 946363185,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161346,
+      "event_id": 10,
+      "section_id": 98,
+      "skybox_PO": 316543591,
+      "skybox_line": 946363188,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161347,
+      "event_id": 10,
+      "section_id": 99,
+      "skybox_PO": 316543595,
+      "skybox_line": 946363193,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161351,
+      "event_id": 10,
+      "section_id": 100,
+      "skybox_PO": 316543601,
+      "skybox_line": 946363200,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161356,
+      "event_id": 10,
+      "section_id": 101,
+      "skybox_PO": 316543615,
+      "skybox_line": 946363217,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161358,
+      "event_id": 10,
+      "section_id": 102,
+      "skybox_PO": 316543621,
+      "skybox_line": 946363223,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161359,
+      "event_id": 10,
+      "section_id": 103,
+      "skybox_PO": 316543625,
+      "skybox_line": 946363228,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161360,
+      "event_id": 10,
+      "section_id": 103,
+      "skybox_PO": 316543628,
+      "skybox_line": 946363231,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308834,
+      "event_id": 10,
+      "section_id": 100,
+      "skybox_PO": 316543610,
+      "skybox_line": 948218975,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742394838,
+      "event_id": 10,
+      "section_id": 96,
+      "skybox_PO": 316543580,
+      "skybox_line": 948361765,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781444,
+      "event_id": 10,
+      "section_id": 97,
+      "skybox_PO": 316543584,
+      "skybox_line": 949063344,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781448,
+      "event_id": 10,
+      "section_id": 99,
+      "skybox_PO": 316543598,
+      "skybox_line": 949063348,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 3
+    },
+    {
+      "inventory_id": 743023600,
+      "event_id": 10,
+      "section_id": 96,
+      "skybox_PO": 316543571,
+      "skybox_line": 949633856,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743023631,
+      "event_id": 10,
+      "section_id": 101,
+      "skybox_PO": 316543618,
+      "skybox_line": 949633902,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333284,
+      "event_id": 10,
+      "section_id": 95,
+      "skybox_PO": 316543558,
+      "skybox_line": 950137457,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 1
+    },
+    {
+      "inventory_id": 743613357,
+      "event_id": 10,
+      "section_id": 103,
+      "skybox_PO": 316543630,
+      "skybox_line": 950547582,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743686067,
+      "event_id": 10,
+      "section_id": 103,
+      "skybox_PO": 316543639,
+      "skybox_line": 950647596,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 1
+    },
+    {
+      "inventory_id": 741161398,
+      "event_id": 11,
+      "section_id": 104,
+      "skybox_PO": 316543730,
+      "skybox_line": 946363351,
+      "list_price": 154.69,
+      "broadcast": true,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161400,
+      "event_id": 11,
+      "section_id": 104,
+      "skybox_PO": 316543733,
+      "skybox_line": 946363354,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161404,
+      "event_id": 11,
+      "section_id": 105,
+      "skybox_PO": 316543736,
+      "skybox_line": 946363359,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161405,
+      "event_id": 11,
+      "section_id": 105,
+      "skybox_PO": 316543737,
+      "skybox_line": 946363360,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161407,
+      "event_id": 11,
+      "section_id": 105,
+      "skybox_PO": 316543739,
+      "skybox_line": 946363364,
+      "list_price": 195.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161408,
+      "event_id": 11,
+      "section_id": 105,
+      "skybox_PO": 316543740,
+      "skybox_line": 946363365,
+      "list_price": 223.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161409,
+      "event_id": 11,
+      "section_id": 105,
+      "skybox_PO": 316543741,
+      "skybox_line": 946363366,
+      "list_price": 278.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161414,
+      "event_id": 11,
+      "section_id": 106,
+      "skybox_PO": 316543743,
+      "skybox_line": 946363369,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161416,
+      "event_id": 11,
+      "section_id": 107,
+      "skybox_PO": 316543744,
+      "skybox_line": 946363371,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161419,
+      "event_id": 11,
+      "section_id": 108,
+      "skybox_PO": 316543746,
+      "skybox_line": 946363374,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161422,
+      "event_id": 11,
+      "section_id": 108,
+      "skybox_PO": 316543748,
+      "skybox_line": 946363383,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161425,
+      "event_id": 11,
+      "section_id": 109,
+      "skybox_PO": 316543749,
+      "skybox_line": 946363388,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161432,
+      "event_id": 11,
+      "section_id": 111,
+      "skybox_PO": 316543754,
+      "skybox_line": 946363396,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161435,
+      "event_id": 11,
+      "section_id": 112,
+      "skybox_PO": 316543755,
+      "skybox_line": 946363397,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161436,
+      "event_id": 11,
+      "section_id": 112,
+      "skybox_PO": 316543756,
+      "skybox_line": 946363399,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161437,
+      "event_id": 11,
+      "section_id": 112,
+      "skybox_PO": 316543757,
+      "skybox_line": 946363400,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161438,
+      "event_id": 11,
+      "section_id": 112,
+      "skybox_PO": 316543758,
+      "skybox_line": 946363401,
+      "list_price": 223.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161439,
+      "event_id": 11,
+      "section_id": 112,
+      "skybox_PO": 316543759,
+      "skybox_line": 946363402,
+      "list_price": 278.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308861,
+      "event_id": 11,
+      "section_id": 104,
+      "skybox_PO": 316543734,
+      "skybox_line": 948219010,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781480,
+      "event_id": 11,
+      "section_id": 105,
+      "skybox_PO": 316543738,
+      "skybox_line": 949063380,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781501,
+      "event_id": 11,
+      "section_id": 107,
+      "skybox_PO": 316543745,
+      "skybox_line": 949063402,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781515,
+      "event_id": 11,
+      "section_id": 110,
+      "skybox_PO": 316543753,
+      "skybox_line": 949063417,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743023654,
+      "event_id": 11,
+      "section_id": 109,
+      "skybox_PO": 316543751,
+      "skybox_line": 949633964,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171550,
+      "event_id": 12,
+      "section_id": 113,
+      "skybox_PO": 313423321,
+      "skybox_line": 939272178,
+      "list_price": 129.25,
+      "broadcast": true,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171554,
+      "event_id": 12,
+      "section_id": 113,
+      "skybox_PO": 313423323,
+      "skybox_line": 939272181,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171565,
+      "event_id": 12,
+      "section_id": 114,
+      "skybox_PO": 313423324,
+      "skybox_line": 939272193,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171579,
+      "event_id": 12,
+      "section_id": 114,
+      "skybox_PO": 313423326,
+      "skybox_line": 939272206,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171587,
+      "event_id": 12,
+      "section_id": 115,
+      "skybox_PO": 313423329,
+      "skybox_line": 939272214,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171591,
+      "event_id": 12,
+      "section_id": 117,
+      "skybox_PO": 313423333,
+      "skybox_line": 939272220,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 737171592,
+      "event_id": 12,
+      "section_id": 117,
+      "skybox_PO": 313423334,
+      "skybox_line": 939272222,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171593,
+      "event_id": 12,
+      "section_id": 118,
+      "skybox_PO": 313423335,
+      "skybox_line": 939272223,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171595,
+      "event_id": 12,
+      "section_id": 118,
+      "skybox_PO": 313423336,
+      "skybox_line": 939272225,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171598,
+      "event_id": 12,
+      "section_id": 119,
+      "skybox_PO": 313423339,
+      "skybox_line": 939272229,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171600,
+      "event_id": 12,
+      "section_id": 121,
+      "skybox_PO": 313423341,
+      "skybox_line": 939272232,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171603,
+      "event_id": 12,
+      "section_id": 123,
+      "skybox_PO": 313423344,
+      "skybox_line": 939272236,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171605,
+      "event_id": 12,
+      "section_id": 125,
+      "skybox_PO": 313423346,
+      "skybox_line": 939272238,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171608,
+      "event_id": 12,
+      "section_id": 125,
+      "skybox_PO": 313423349,
+      "skybox_line": 939272241,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171609,
+      "event_id": 12,
+      "section_id": 125,
+      "skybox_PO": 313423350,
+      "skybox_line": 939272242,
+      "list_price": 223.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 742308898,
+      "event_id": 12,
+      "section_id": 114,
+      "skybox_PO": 313423325,
+      "skybox_line": 948219047,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308905,
+      "event_id": 12,
+      "section_id": 116,
+      "skybox_PO": 313423330,
+      "skybox_line": 948219053,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308907,
+      "event_id": 12,
+      "section_id": 116,
+      "skybox_PO": 313423331,
+      "skybox_line": 948219055,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308933,
+      "event_id": 12,
+      "section_id": 122,
+      "skybox_PO": 313423342,
+      "skybox_line": 948219094,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308939,
+      "event_id": 12,
+      "section_id": 124,
+      "skybox_PO": 313423345,
+      "skybox_line": 948219102,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308945,
+      "event_id": 12,
+      "section_id": 125,
+      "skybox_PO": 313423348,
+      "skybox_line": 948219112,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781548,
+      "event_id": 12,
+      "section_id": 120,
+      "skybox_PO": 313423340,
+      "skybox_line": 949063457,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743684539,
+      "event_id": 12,
+      "section_id": 114,
+      "skybox_PO": 313423327,
+      "skybox_line": 950645322,
+      "list_price": 223.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743684541,
+      "event_id": 12,
+      "section_id": 119,
+      "skybox_PO": 313423338,
+      "skybox_line": 950645325,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171527,
+      "event_id": 13,
+      "section_id": 126,
+      "skybox_PO": 313423299,
+      "skybox_line": 939272150,
+      "list_price": 118.25,
+      "broadcast": true,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171528,
+      "event_id": 13,
+      "section_id": 126,
+      "skybox_PO": 313423300,
+      "skybox_line": 939272153,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171529,
+      "event_id": 13,
+      "section_id": 126,
+      "skybox_PO": 313423301,
+      "skybox_line": 939272154,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171531,
+      "event_id": 13,
+      "section_id": 127,
+      "skybox_PO": 313423302,
+      "skybox_line": 939272157,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171532,
+      "event_id": 13,
+      "section_id": 127,
+      "skybox_PO": 313423303,
+      "skybox_line": 939272158,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171534,
+      "event_id": 13,
+      "section_id": 128,
+      "skybox_PO": 313423305,
+      "skybox_line": 939272160,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171535,
+      "event_id": 13,
+      "section_id": 129,
+      "skybox_PO": 313423306,
+      "skybox_line": 939272161,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171537,
+      "event_id": 13,
+      "section_id": 130,
+      "skybox_PO": 313423308,
+      "skybox_line": 939272163,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 737171539,
+      "event_id": 13,
+      "section_id": 131,
+      "skybox_PO": 313423310,
+      "skybox_line": 939272165,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171541,
+      "event_id": 13,
+      "section_id": 132,
+      "skybox_PO": 313423312,
+      "skybox_line": 939272167,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171542,
+      "event_id": 13,
+      "section_id": 132,
+      "skybox_PO": 313423313,
+      "skybox_line": 939272168,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171545,
+      "event_id": 13,
+      "section_id": 133,
+      "skybox_PO": 313423316,
+      "skybox_line": 939272171,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171546,
+      "event_id": 13,
+      "section_id": 134,
+      "skybox_PO": 313423317,
+      "skybox_line": 939272172,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171548,
+      "event_id": 13,
+      "section_id": 134,
+      "skybox_PO": 313423319,
+      "skybox_line": 939272174,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171549,
+      "event_id": 13,
+      "section_id": 134,
+      "skybox_PO": 313423320,
+      "skybox_line": 939272176,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308959,
+      "event_id": 13,
+      "section_id": 127,
+      "skybox_PO": 313423304,
+      "skybox_line": 948219133,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308965,
+      "event_id": 13,
+      "section_id": 130,
+      "skybox_PO": 313423309,
+      "skybox_line": 948219143,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743023707,
+      "event_id": 13,
+      "section_id": 129,
+      "skybox_PO": 313423307,
+      "skybox_line": 949634084,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171623,
+      "event_id": 14,
+      "section_id": 136,
+      "skybox_PO": 313423365,
+      "skybox_line": 939272273,
+      "list_price": 278.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 0
+    },
+    {
+      "inventory_id": 737171625,
+      "event_id": 14,
+      "section_id": 137,
+      "skybox_PO": 313423367,
+      "skybox_line": 939272276,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171629,
+      "event_id": 14,
+      "section_id": 139,
+      "skybox_PO": 313423371,
+      "skybox_line": 939272282,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171631,
+      "event_id": 14,
+      "section_id": 141,
+      "skybox_PO": 313423373,
+      "skybox_line": 939272285,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171632,
+      "event_id": 14,
+      "section_id": 142,
+      "skybox_PO": 313423374,
+      "skybox_line": 939272286,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171633,
+      "event_id": 14,
+      "section_id": 143,
+      "skybox_PO": 313423375,
+      "skybox_line": 939272287,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171635,
+      "event_id": 14,
+      "section_id": 144,
+      "skybox_PO": 313423376,
+      "skybox_line": 939272288,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171639,
+      "event_id": 14,
+      "section_id": 146,
+      "skybox_PO": 313423379,
+      "skybox_line": 939272293,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171640,
+      "event_id": 14,
+      "section_id": 146,
+      "skybox_PO": 313423380,
+      "skybox_line": 939272294,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171643,
+      "event_id": 14,
+      "section_id": 149,
+      "skybox_PO": 313423384,
+      "skybox_line": 939272298,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171645,
+      "event_id": 14,
+      "section_id": 151,
+      "skybox_PO": 313423387,
+      "skybox_line": 939272301,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 737171648,
+      "event_id": 14,
+      "section_id": 152,
+      "skybox_PO": 313423390,
+      "skybox_line": 939272304,
+      "list_price": 209.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742308981,
+      "event_id": 14,
+      "section_id": 136,
+      "skybox_PO": 313423364,
+      "skybox_line": 948219173,
+      "list_price": 195.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308988,
+      "event_id": 14,
+      "section_id": 137,
+      "skybox_PO": 313423368,
+      "skybox_line": 948219180,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742308993,
+      "event_id": 14,
+      "section_id": 139,
+      "skybox_PO": 313423370,
+      "skybox_line": 948219183,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742309018,
+      "event_id": 14,
+      "section_id": 145,
+      "skybox_PO": 313423378,
+      "skybox_line": 948219206,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 742309045,
+      "event_id": 14,
+      "section_id": 148,
+      "skybox_PO": 313423383,
+      "skybox_line": 948219240,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742309051,
+      "event_id": 14,
+      "section_id": 150,
+      "skybox_PO": 313423385,
+      "skybox_line": 948219246,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 742781634,
+      "event_id": 14,
+      "section_id": 152,
+      "skybox_PO": 313423389,
+      "skybox_line": 949063553,
+      "list_price": 195.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743023758,
+      "event_id": 14,
+      "section_id": 140,
+      "skybox_PO": 313423372,
+      "skybox_line": 949634184,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743023766,
+      "event_id": 14,
+      "section_id": 147,
+      "skybox_PO": 313423381,
+      "skybox_line": 949634200,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333572,
+      "event_id": 14,
+      "section_id": 144,
+      "skybox_PO": 313423377,
+      "skybox_line": 950137854,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743613374,
+      "event_id": 14,
+      "section_id": 152,
+      "skybox_PO": 313423388,
+      "skybox_line": 950547598,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743613378,
+      "event_id": 14,
+      "section_id": 136,
+      "skybox_PO": 313423363,
+      "skybox_line": 950547601,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743686092,
+      "event_id": 14,
+      "section_id": 138,
+      "skybox_PO": 313423369,
+      "skybox_line": 950647623,
+      "list_price": 168.44,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 2
+    },
+    {
+      "inventory_id": 741161365,
+      "event_id": 16,
+      "section_id": 162,
+      "skybox_PO": 316543643,
+      "skybox_line": 946363249,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161366,
+      "event_id": 16,
+      "section_id": 162,
+      "skybox_PO": 316543646,
+      "skybox_line": 946363253,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161367,
+      "event_id": 16,
+      "section_id": 163,
+      "skybox_PO": 316543650,
+      "skybox_line": 946363257,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161369,
+      "event_id": 16,
+      "section_id": 163,
+      "skybox_PO": 316543653,
+      "skybox_line": 946363261,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161370,
+      "event_id": 16,
+      "section_id": 163,
+      "skybox_PO": 316543655,
+      "skybox_line": 946363263,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161372,
+      "event_id": 16,
+      "section_id": 163,
+      "skybox_PO": 316543658,
+      "skybox_line": 946363267,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161374,
+      "event_id": 16,
+      "section_id": 164,
+      "skybox_PO": 316543666,
+      "skybox_line": 946363278,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161375,
+      "event_id": 16,
+      "section_id": 165,
+      "skybox_PO": 316543670,
+      "skybox_line": 946363282,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161379,
+      "event_id": 16,
+      "section_id": 165,
+      "skybox_PO": 316543679,
+      "skybox_line": 946363293,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161380,
+      "event_id": 16,
+      "section_id": 166,
+      "skybox_PO": 316543685,
+      "skybox_line": 946363300,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161381,
+      "event_id": 16,
+      "section_id": 166,
+      "skybox_PO": 316543687,
+      "skybox_line": 946363302,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161382,
+      "event_id": 16,
+      "section_id": 167,
+      "skybox_PO": 316543691,
+      "skybox_line": 946363306,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161383,
+      "event_id": 16,
+      "section_id": 167,
+      "skybox_PO": 316543693,
+      "skybox_line": 946363308,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161387,
+      "event_id": 16,
+      "section_id": 168,
+      "skybox_PO": 316543697,
+      "skybox_line": 946363315,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161388,
+      "event_id": 16,
+      "section_id": 168,
+      "skybox_PO": 316543700,
+      "skybox_line": 946363318,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161390,
+      "event_id": 16,
+      "section_id": 169,
+      "skybox_PO": 316543704,
+      "skybox_line": 946363323,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161392,
+      "event_id": 16,
+      "section_id": 170,
+      "skybox_PO": 316543714,
+      "skybox_line": 946363334,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161393,
+      "event_id": 16,
+      "section_id": 170,
+      "skybox_PO": 316543716,
+      "skybox_line": 946363336,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161394,
+      "event_id": 16,
+      "section_id": 170,
+      "skybox_PO": 316543718,
+      "skybox_line": 946363339,
+      "list_price": 154.69,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161397,
+      "event_id": 16,
+      "section_id": 170,
+      "skybox_PO": 316543726,
+      "skybox_line": 946363347,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161441,
+      "event_id": 17,
+      "section_id": 171,
+      "skybox_PO": 316543760,
+      "skybox_line": 946363403,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 1
+    },
+    {
+      "inventory_id": 741161442,
+      "event_id": 17,
+      "section_id": 171,
+      "skybox_PO": 316543761,
+      "skybox_line": 946363404,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161443,
+      "event_id": 17,
+      "section_id": 171,
+      "skybox_PO": 316543763,
+      "skybox_line": 946363406,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161446,
+      "event_id": 17,
+      "section_id": 172,
+      "skybox_PO": 316543765,
+      "skybox_line": 946363410,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161447,
+      "event_id": 17,
+      "section_id": 172,
+      "skybox_PO": 316543766,
+      "skybox_line": 946363411,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161448,
+      "event_id": 17,
+      "section_id": 172,
+      "skybox_PO": 316543768,
+      "skybox_line": 946363415,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161449,
+      "event_id": 17,
+      "section_id": 172,
+      "skybox_PO": 316543769,
+      "skybox_line": 946363416,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161450,
+      "event_id": 17,
+      "section_id": 173,
+      "skybox_PO": 316543770,
+      "skybox_line": 946363417,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161454,
+      "event_id": 17,
+      "section_id": 175,
+      "skybox_PO": 316543774,
+      "skybox_line": 946363423,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161456,
+      "event_id": 17,
+      "section_id": 176,
+      "skybox_PO": 316543775,
+      "skybox_line": 946363425,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161457,
+      "event_id": 17,
+      "section_id": 176,
+      "skybox_PO": 316543776,
+      "skybox_line": 946363426,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161458,
+      "event_id": 17,
+      "section_id": 177,
+      "skybox_PO": 316543778,
+      "skybox_line": 946363428,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161460,
+      "event_id": 17,
+      "section_id": 178,
+      "skybox_PO": 316543779,
+      "skybox_line": 946363430,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161461,
+      "event_id": 17,
+      "section_id": 179,
+      "skybox_PO": 316543780,
+      "skybox_line": 946363431,
+      "list_price": 118.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161462,
+      "event_id": 17,
+      "section_id": 179,
+      "skybox_PO": 316543781,
+      "skybox_line": 946363432,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161465,
+      "event_id": 17,
+      "section_id": 179,
+      "skybox_PO": 316543783,
+      "skybox_line": 946363435,
+      "list_price": 140.94,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 741161466,
+      "event_id": 17,
+      "section_id": 179,
+      "skybox_PO": 316543784,
+      "skybox_line": 946363436,
+      "list_price": 182.19,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743333772,
+      "event_id": 17,
+      "section_id": 175,
+      "skybox_PO": 316543772,
+      "skybox_line": 950138184,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    },
+    {
+      "inventory_id": 743875421,
+      "event_id": 17,
+      "section_id": 174,
+      "skybox_PO": 316543771,
+      "skybox_line": 950963926,
+      "list_price": 129.25,
+      "broadcast": false,
+      "status": "active",
+      "seat_count": 4
+    }
+  ],
+  "sections": [
+    {
+      "tickets_section_id": 6987,
+      "event_id": 1,
+      "code": "B",
+      "capacity": 226,
+      "available": 118
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 1,
+      "code": "C",
+      "capacity": 250,
+      "available": 103
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 1,
+      "code": "DD",
+      "capacity": 48,
+      "available": 27
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 1,
+      "code": "EE",
+      "capacity": 120,
+      "available": 69
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 1,
+      "code": "FF",
+      "capacity": 160,
+      "available": 67
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 1,
+      "code": "MM",
+      "capacity": 160,
+      "available": 65
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 1,
+      "code": "NN",
+      "capacity": 160,
+      "available": 106
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 1,
+      "code": "OO",
+      "capacity": 64,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 7008,
+      "event_id": 1,
+      "code": "SS",
+      "capacity": 40,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 7009,
+      "event_id": 1,
+      "code": "TT",
+      "capacity": 40,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 7010,
+      "event_id": 1,
+      "code": "UU",
+      "capacity": 24,
+      "available": 24
+    },
+    {
+      "tickets_section_id": 7011,
+      "event_id": 1,
+      "code": "VV",
+      "capacity": 24,
+      "available": 24
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 1,
+      "code": "A",
+      "capacity": 238,
+      "available": 104
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 2,
+      "code": "B",
+      "capacity": 187,
+      "available": 105
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 2,
+      "code": "C",
+      "capacity": 199,
+      "available": 150
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 2,
+      "code": "DD",
+      "capacity": 20,
+      "available": 20
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 2,
+      "code": "EE",
+      "capacity": 102,
+      "available": 70
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 2,
+      "code": "FF",
+      "capacity": 122,
+      "available": 75
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 2,
+      "code": "MM",
+      "capacity": 115,
+      "available": 63
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 2,
+      "code": "NN",
+      "capacity": 134,
+      "available": 106
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 2,
+      "code": "OO",
+      "capacity": 52,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 7008,
+      "event_id": 2,
+      "code": "SS",
+      "capacity": 40,
+      "available": 24
+    },
+    {
+      "tickets_section_id": 7009,
+      "event_id": 2,
+      "code": "TT",
+      "capacity": 38,
+      "available": 20
+    },
+    {
+      "tickets_section_id": 7010,
+      "event_id": 2,
+      "code": "UU",
+      "capacity": 16,
+      "available": 13
+    },
+    {
+      "tickets_section_id": 7011,
+      "event_id": 2,
+      "code": "VV",
+      "capacity": 16,
+      "available": 14
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 2,
+      "code": "A",
+      "capacity": 190,
+      "available": 126
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 3,
+      "code": "DD",
+      "capacity": 32,
+      "available": 17
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 3,
+      "code": "EE",
+      "capacity": 50,
+      "available": 9
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 3,
+      "code": "FF",
+      "capacity": 50,
+      "available": 30
+    },
+    {
+      "tickets_section_id": 6999,
+      "event_id": 3,
+      "code": "LL",
+      "capacity": 52,
+      "available": 35
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 3,
+      "code": "MM",
+      "capacity": 80,
+      "available": 43
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 3,
+      "code": "NN",
+      "capacity": 80,
+      "available": 32
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 3,
+      "code": "OO",
+      "capacity": 52,
+      "available": 18
+    },
+    {
+      "tickets_section_id": 7008,
+      "event_id": 3,
+      "code": "SS",
+      "capacity": 48,
+      "available": 47
+    },
+    {
+      "tickets_section_id": 7009,
+      "event_id": 3,
+      "code": "TT",
+      "capacity": 48,
+      "available": 46
+    },
+    {
+      "tickets_section_id": 7010,
+      "event_id": 3,
+      "code": "UU",
+      "capacity": 48,
+      "available": 36
+    },
+    {
+      "tickets_section_id": 7011,
+      "event_id": 3,
+      "code": "VV",
+      "capacity": 48,
+      "available": 23
+    },
+    {
+      "tickets_section_id": 7014,
+      "event_id": 3,
+      "code": "H",
+      "capacity": 50,
+      "available": 15
+    },
+    {
+      "tickets_section_id": 7015,
+      "event_id": 3,
+      "code": "G",
+      "capacity": 28,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 10322,
+      "event_id": 3,
+      "code": "J",
+      "capacity": 70,
+      "available": 10
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 4,
+      "code": "B",
+      "capacity": 224,
+      "available": 130
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 4,
+      "code": "C",
+      "capacity": 280,
+      "available": 182
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 4,
+      "code": "DD",
+      "capacity": 24,
+      "available": 16
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 4,
+      "code": "EE",
+      "capacity": 70,
+      "available": 24
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 4,
+      "code": "FF",
+      "capacity": 100,
+      "available": 36
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 4,
+      "code": "MM",
+      "capacity": 130,
+      "available": 56
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 4,
+      "code": "NN",
+      "capacity": 130,
+      "available": 92
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 4,
+      "code": "OO",
+      "capacity": 52,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 4,
+      "code": "A",
+      "capacity": 252,
+      "available": 143
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 5,
+      "code": "B",
+      "capacity": 240,
+      "available": 188
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 5,
+      "code": "C",
+      "capacity": 310,
+      "available": 227
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 5,
+      "code": "DD",
+      "capacity": 32,
+      "available": 28
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 5,
+      "code": "EE",
+      "capacity": 80,
+      "available": 56
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 5,
+      "code": "FF",
+      "capacity": 120,
+      "available": 81
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 5,
+      "code": "MM",
+      "capacity": 120,
+      "available": 37
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 5,
+      "code": "NN",
+      "capacity": 120,
+      "available": 88
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 5,
+      "code": "OO",
+      "capacity": 48,
+      "available": 36
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 5,
+      "code": "A",
+      "capacity": 276,
+      "available": 179
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 6,
+      "code": "B",
+      "capacity": 224,
+      "available": 207
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 6,
+      "code": "C",
+      "capacity": 322,
+      "available": 301
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 6,
+      "code": "DD",
+      "capacity": 52,
+      "available": 46
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 6,
+      "code": "EE",
+      "capacity": 140,
+      "available": 138
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 6,
+      "code": "FF",
+      "capacity": 160,
+      "available": 150
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 6,
+      "code": "MM",
+      "capacity": 160,
+      "available": 153
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 6,
+      "code": "NN",
+      "capacity": 150,
+      "available": 144
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 6,
+      "code": "OO",
+      "capacity": 60,
+      "available": 58
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 6,
+      "code": "A",
+      "capacity": 266,
+      "available": 240
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 7,
+      "code": "B",
+      "capacity": 208,
+      "available": 125
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 7,
+      "code": "C",
+      "capacity": 332,
+      "available": 243
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 7,
+      "code": "DD",
+      "capacity": 40,
+      "available": 23
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 7,
+      "code": "EE",
+      "capacity": 98,
+      "available": 28
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 7,
+      "code": "FF",
+      "capacity": 128,
+      "available": 55
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 7,
+      "code": "MM",
+      "capacity": 138,
+      "available": 57
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 7,
+      "code": "NN",
+      "capacity": 128,
+      "available": 74
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 7,
+      "code": "OO",
+      "capacity": 50,
+      "available": 27
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 7,
+      "code": "A",
+      "capacity": 280,
+      "available": 179
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 8,
+      "code": "B",
+      "capacity": 224,
+      "available": 193
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 8,
+      "code": "C",
+      "capacity": 264,
+      "available": 212
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 8,
+      "code": "DD",
+      "capacity": 40,
+      "available": 34
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 8,
+      "code": "EE",
+      "capacity": 100,
+      "available": 82
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 8,
+      "code": "FF",
+      "capacity": 130,
+      "available": 102
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 8,
+      "code": "MM",
+      "capacity": 130,
+      "available": 101
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 8,
+      "code": "NN",
+      "capacity": 120,
+      "available": 103
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 8,
+      "code": "OO",
+      "capacity": 48,
+      "available": 41
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 8,
+      "code": "A",
+      "capacity": 238,
+      "available": 182
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 9,
+      "code": "B",
+      "capacity": 224,
+      "available": 29
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 9,
+      "code": "C",
+      "capacity": 336,
+      "available": 110
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 9,
+      "code": "DD",
+      "capacity": 52,
+      "available": 22
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 9,
+      "code": "EE",
+      "capacity": 140,
+      "available": 24
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 9,
+      "code": "FF",
+      "capacity": 160,
+      "available": 32
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 9,
+      "code": "MM",
+      "capacity": 160,
+      "available": 29
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 9,
+      "code": "NN",
+      "capacity": 150,
+      "available": 32
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 9,
+      "code": "OO",
+      "capacity": 58,
+      "available": 26
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 9,
+      "code": "A",
+      "capacity": 280,
+      "available": 81
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 10,
+      "code": "B",
+      "capacity": 232,
+      "available": 212
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 10,
+      "code": "C",
+      "capacity": 322,
+      "available": 265
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 10,
+      "code": "DD",
+      "capacity": 40,
+      "available": 39
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 10,
+      "code": "EE",
+      "capacity": 100,
+      "available": 100
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 10,
+      "code": "FF",
+      "capacity": 130,
+      "available": 85
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 10,
+      "code": "MM",
+      "capacity": 130,
+      "available": 114
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 10,
+      "code": "NN",
+      "capacity": 120,
+      "available": 113
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 10,
+      "code": "OO",
+      "capacity": 44,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 10,
+      "code": "A",
+      "capacity": 252,
+      "available": 182
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 11,
+      "code": "B",
+      "capacity": 232,
+      "available": 152
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 11,
+      "code": "C",
+      "capacity": 309,
+      "available": 261
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 11,
+      "code": "DD",
+      "capacity": 40,
+      "available": 38
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 11,
+      "code": "EE",
+      "capacity": 110,
+      "available": 106
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 11,
+      "code": "FF",
+      "capacity": 130,
+      "available": 119
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 11,
+      "code": "MM",
+      "capacity": 130,
+      "available": 100
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 11,
+      "code": "NN",
+      "capacity": 120,
+      "available": 101
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 11,
+      "code": "OO",
+      "capacity": 46,
+      "available": 46
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 11,
+      "code": "A",
+      "capacity": 294,
+      "available": 251
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 12,
+      "code": "B",
+      "capacity": 224,
+      "available": 84
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 12,
+      "code": "C",
+      "capacity": 292,
+      "available": 201
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 12,
+      "code": "DD",
+      "capacity": 40,
+      "available": 34
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 12,
+      "code": "EE",
+      "capacity": 100,
+      "available": 72
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 12,
+      "code": "FF",
+      "capacity": 130,
+      "available": 77
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 12,
+      "code": "MM",
+      "capacity": 130,
+      "available": 56
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 12,
+      "code": "NN",
+      "capacity": 120,
+      "available": 80
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 12,
+      "code": "OO",
+      "capacity": 48,
+      "available": 39
+    },
+    {
+      "tickets_section_id": 7008,
+      "event_id": 12,
+      "code": "SS",
+      "capacity": 40,
+      "available": 32
+    },
+    {
+      "tickets_section_id": 7009,
+      "event_id": 12,
+      "code": "TT",
+      "capacity": 40,
+      "available": 28
+    },
+    {
+      "tickets_section_id": 7010,
+      "event_id": 12,
+      "code": "UU",
+      "capacity": 40,
+      "available": 26
+    },
+    {
+      "tickets_section_id": 7011,
+      "event_id": 12,
+      "code": "VV",
+      "capacity": 40,
+      "available": 32
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 12,
+      "code": "A",
+      "capacity": 280,
+      "available": 166
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 13,
+      "code": "B",
+      "capacity": 240,
+      "available": 214
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 13,
+      "code": "C",
+      "capacity": 316,
+      "available": 262
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 13,
+      "code": "DD",
+      "capacity": 32,
+      "available": 29
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 13,
+      "code": "EE",
+      "capacity": 80,
+      "available": 74
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 13,
+      "code": "FF",
+      "capacity": 110,
+      "available": 79
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 13,
+      "code": "MM",
+      "capacity": 100,
+      "available": 55
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 13,
+      "code": "NN",
+      "capacity": 100,
+      "available": 84
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 13,
+      "code": "OO",
+      "capacity": 40,
+      "available": 34
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 13,
+      "code": "A",
+      "capacity": 266,
+      "available": 208
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 14,
+      "code": "B",
+      "capacity": 238,
+      "available": 19
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 14,
+      "code": "C",
+      "capacity": 332,
+      "available": 107
+    },
+    {
+      "tickets_section_id": 6989,
+      "event_id": 14,
+      "code": "D",
+      "capacity": 84,
+      "available": 66
+    },
+    {
+      "tickets_section_id": 6990,
+      "event_id": 14,
+      "code": "E",
+      "capacity": 144,
+      "available": 35
+    },
+    {
+      "tickets_section_id": 6991,
+      "event_id": 14,
+      "code": "F",
+      "capacity": 126,
+      "available": 108
+    },
+    {
+      "tickets_section_id": 6992,
+      "event_id": 14,
+      "code": "AA",
+      "capacity": 68,
+      "available": 46
+    },
+    {
+      "tickets_section_id": 6993,
+      "event_id": 14,
+      "code": "BB",
+      "capacity": 118,
+      "available": 99
+    },
+    {
+      "tickets_section_id": 6994,
+      "event_id": 14,
+      "code": "CC",
+      "capacity": 66,
+      "available": 58
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 14,
+      "code": "DD",
+      "capacity": 52,
+      "available": 22
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 14,
+      "code": "EE",
+      "capacity": 148,
+      "available": 34
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 14,
+      "code": "FF",
+      "capacity": 170,
+      "available": 42
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 14,
+      "code": "MM",
+      "capacity": 168,
+      "available": 34
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 14,
+      "code": "NN",
+      "capacity": 168,
+      "available": 58
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 14,
+      "code": "OO",
+      "capacity": 68,
+      "available": 26
+    },
+    {
+      "tickets_section_id": 7005,
+      "event_id": 14,
+      "code": "PP",
+      "capacity": 68,
+      "available": 58
+    },
+    {
+      "tickets_section_id": 7006,
+      "event_id": 14,
+      "code": "QQ",
+      "capacity": 118,
+      "available": 91
+    },
+    {
+      "tickets_section_id": 7007,
+      "event_id": 14,
+      "code": "RR",
+      "capacity": 68,
+      "available": 58
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 14,
+      "code": "A",
+      "capacity": 320,
+      "available": 58
+    },
+    {
+      "tickets_section_id": 6987,
+      "event_id": 15,
+      "code": "B",
+      "capacity": 240,
+      "available": 191
+    },
+    {
+      "tickets_section_id": 6988,
+      "event_id": 15,
+      "code": "C",
+      "capacity": 314,
+      "available": 250
+    },
+    {
+      "tickets_section_id": 6995,
+      "event_id": 15,
+      "code": "DD",
+      "capacity": 52,
+      "available": 46
+    },
+    {
+      "tickets_section_id": 6996,
+      "event_id": 15,
+      "code": "EE",
+      "capacity": 130,
+      "available": 97
+    },
+    {
+      "tickets_section_id": 6997,
+      "event_id": 15,
+      "code": "FF",
+      "capacity": 160,
+      "available": 136
+    },
+    {
+      "tickets_section_id": 7000,
+      "event_id": 15,
+      "code": "MM",
+      "capacity": 160,
+      "available": 129
+    },
+    {
+      "tickets_section_id": 7001,
+      "event_id": 15,
+      "code": "NN",
+      "capacity": 150,
+      "available": 134
+    },
+    {
+      "tickets_section_id": 7004,
+      "event_id": 15,
+      "code": "OO",
+      "capacity": 60,
+      "available": 50
+    },
+    {
+      "tickets_section_id": 7021,
+      "event_id": 15,
+      "code": "A",
+      "capacity": 294,
+      "available": 226
+    },
+    {
+      "tickets_section_id": 11046,
+      "event_id": 16,
+      "code": "102",
+      "capacity": 208,
+      "available": 179
+    },
+    {
+      "tickets_section_id": 11047,
+      "event_id": 16,
+      "code": "103",
+      "capacity": 336,
+      "available": 323
+    },
+    {
+      "tickets_section_id": 11056,
+      "event_id": 16,
+      "code": "204",
+      "capacity": 20,
+      "available": 18
+    },
+    {
+      "tickets_section_id": 11058,
+      "event_id": 16,
+      "code": "203",
+      "capacity": 100,
+      "available": 100
+    },
+    {
+      "tickets_section_id": 11059,
+      "event_id": 16,
+      "code": "202",
+      "capacity": 98,
+      "available": 96
+    },
+    {
+      "tickets_section_id": 11062,
+      "event_id": 16,
+      "code": "219",
+      "capacity": 100,
+      "available": 89
+    },
+    {
+      "tickets_section_id": 11063,
+      "event_id": 16,
+      "code": "218",
+      "capacity": 100,
+      "available": 100
+    },
+    {
+      "tickets_section_id": 11066,
+      "event_id": 16,
+      "code": "217",
+      "capacity": 20,
+      "available": 20
+    },
+    {
+      "tickets_section_id": 11083,
+      "event_id": 16,
+      "code": "101",
+      "capacity": 318,
+      "available": 304
+    },
+    {
+      "tickets_section_id": 11046,
+      "event_id": 17,
+      "code": "102",
+      "capacity": 224,
+      "available": 208
+    },
+    {
+      "tickets_section_id": 11047,
+      "event_id": 17,
+      "code": "103",
+      "capacity": 266,
+      "available": 232
+    },
+    {
+      "tickets_section_id": 11056,
+      "event_id": 17,
+      "code": "204",
+      "capacity": 40,
+      "available": 40
+    },
+    {
+      "tickets_section_id": 11058,
+      "event_id": 17,
+      "code": "203",
+      "capacity": 110,
+      "available": 97
+    },
+    {
+      "tickets_section_id": 11059,
+      "event_id": 17,
+      "code": "202",
+      "capacity": 130,
+      "available": 118
+    },
+    {
+      "tickets_section_id": 11062,
+      "event_id": 17,
+      "code": "219",
+      "capacity": 110,
+      "available": 89
+    },
+    {
+      "tickets_section_id": 11063,
+      "event_id": 17,
+      "code": "218",
+      "capacity": 120,
+      "available": 114
+    },
+    {
+      "tickets_section_id": 11066,
+      "event_id": 17,
+      "code": "217",
+      "capacity": 46,
+      "available": 46
+    },
+    {
+      "tickets_section_id": 11083,
+      "event_id": 17,
+      "code": "101",
+      "capacity": 238,
+      "available": 213
+    },
+    {
+      "tickets_section_id": 4080,
+      "event_id": 18,
+      "code": "T1101",
+      "capacity": 292,
+      "available": 128
+    },
+    {
+      "tickets_section_id": 4093,
+      "event_id": 18,
+      "code": "T1303",
+      "capacity": 338,
+      "available": 14
+    },
+    {
+      "tickets_section_id": 4085,
+      "event_id": 18,
+      "code": "T1206",
+      "capacity": 250,
+      "available": 96
+    },
+    {
+      "tickets_section_id": 4088,
+      "event_id": 18,
+      "code": "T1202",
+      "capacity": 231,
+      "available": 53
+    },
+    {
+      "tickets_section_id": 3727,
+      "event_id": 18,
+      "code": "A049A",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 4091,
+      "event_id": 18,
+      "code": "T1207",
+      "capacity": 356,
+      "available": 124
+    },
+    {
+      "tickets_section_id": 4079,
+      "event_id": 18,
+      "code": "T1107",
+      "capacity": 304,
+      "available": 188
+    },
+    {
+      "tickets_section_id": 3730,
+      "event_id": 18,
+      "code": "A054A",
+      "capacity": 4,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 4084,
+      "event_id": 18,
+      "code": "T1205",
+      "capacity": 165,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4087,
+      "event_id": 18,
+      "code": "T1201",
+      "capacity": 380,
+      "available": 182
+    },
+    {
+      "tickets_section_id": 3726,
+      "event_id": 18,
+      "code": "A051A",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 4083,
+      "event_id": 18,
+      "code": "T1204",
+      "capacity": 83,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4192,
+      "event_id": 18,
+      "code": "D77",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 4209,
+      "event_id": 18,
+      "code": "D52",
+      "capacity": 8,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 4205,
+      "event_id": 18,
+      "code": "D58",
+      "capacity": 8,
+      "available": 4
+    },
+    {
+      "tickets_section_id": 4199,
+      "event_id": 18,
+      "code": "D56",
+      "capacity": 8,
+      "available": 6
+    },
+    {
+      "tickets_section_id": 3998,
+      "event_id": 18,
+      "code": "F69",
+      "capacity": 26,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 3749,
+      "event_id": 18,
+      "code": "R41",
+      "capacity": 42,
+      "available": 9
+    },
+    {
+      "tickets_section_id": 4194,
+      "event_id": 18,
+      "code": "D75",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 3907,
+      "event_id": 18,
+      "code": "H48",
+      "capacity": 12,
+      "available": 12
+    },
+    {
+      "tickets_section_id": 3890,
+      "event_id": 18,
+      "code": "G25",
+      "capacity": 289,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 3873,
+      "event_id": 18,
+      "code": "G30",
+      "capacity": 398,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 4201,
+      "event_id": 18,
+      "code": "D54",
+      "capacity": 8,
+      "available": 6
+    },
+    {
+      "tickets_section_id": 3975,
+      "event_id": 18,
+      "code": "F77",
+      "capacity": 25,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4098,
+      "event_id": 18,
+      "code": "B93",
+      "capacity": 214,
+      "available": 11
+    },
+    {
+      "tickets_section_id": 3899,
+      "event_id": 18,
+      "code": "G5",
+      "capacity": 283,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4108,
+      "event_id": 18,
+      "code": "B91",
+      "capacity": 175,
+      "available": 121
+    },
+    {
+      "tickets_section_id": 4112,
+      "event_id": 18,
+      "code": "B163",
+      "capacity": 140,
+      "available": 29
+    },
+    {
+      "tickets_section_id": 4122,
+      "event_id": 18,
+      "code": "B161",
+      "capacity": 93,
+      "available": 3
+    },
+    {
+      "tickets_section_id": 4184,
+      "event_id": 18,
+      "code": "D79",
+      "capacity": 6,
+      "available": 4
+    },
+    {
+      "tickets_section_id": 3930,
+      "event_id": 18,
+      "code": "H40",
+      "capacity": 13,
+      "available": 13
+    },
+    {
+      "tickets_section_id": 3924,
+      "event_id": 18,
+      "code": "H42",
+      "capacity": 6,
+      "available": 6
+    },
+    {
+      "tickets_section_id": 4193,
+      "event_id": 18,
+      "code": "D72",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 3891,
+      "event_id": 18,
+      "code": "G28",
+      "capacity": 92,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4191,
+      "event_id": 18,
+      "code": "D74",
+      "capacity": 8,
+      "available": 6
+    },
+    {
+      "tickets_section_id": 3932,
+      "event_id": 18,
+      "code": "H50",
+      "capacity": 9,
+      "available": 6
+    },
+    {
+      "tickets_section_id": 4197,
+      "event_id": 18,
+      "code": "D76",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 4203,
+      "event_id": 18,
+      "code": "D60",
+      "capacity": 8,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 3984,
+      "event_id": 18,
+      "code": "F71",
+      "capacity": 68,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 3864,
+      "event_id": 18,
+      "code": "R39",
+      "capacity": 28,
+      "available": 6
+    },
+    {
+      "tickets_section_id": 4115,
+      "event_id": 18,
+      "code": "B164",
+      "capacity": 86,
+      "available": 8
+    },
+    {
+      "tickets_section_id": 4175,
+      "event_id": 18,
+      "code": "F14",
+      "capacity": 26,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 4096,
+      "event_id": 18,
+      "code": "B95",
+      "capacity": 140,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 3863,
+      "event_id": 18,
+      "code": "R37",
+      "capacity": 28,
+      "available": 4
+    },
+    {
+      "tickets_section_id": 3838,
+      "event_id": 18,
+      "code": "PC01",
+      "capacity": 43,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4107,
+      "event_id": 18,
+      "code": "B92",
+      "capacity": 315,
+      "available": 88
+    },
+    {
+      "tickets_section_id": 4195,
+      "event_id": 18,
+      "code": "D78",
+      "capacity": 8,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 3820,
+      "event_id": 18,
+      "code": "J510",
+      "capacity": 30,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4125,
+      "event_id": 18,
+      "code": "B162",
+      "capacity": 104,
+      "available": 2
+    },
+    {
+      "tickets_section_id": 3881,
+      "event_id": 18,
+      "code": "G9",
+      "capacity": 205,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 3836,
+      "event_id": 18,
+      "code": "PC03",
+      "capacity": 38,
+      "available": 1
+    },
+    {
+      "tickets_section_id": 4204,
+      "event_id": 18,
+      "code": "D73",
+      "capacity": 8,
+      "available": 8
+    },
+    {
+      "tickets_section_id": null,
+      "event_id": 18,
+      "code": "B94",
+      "capacity": null,
+      "available": null
+    },
+    {
+      "tickets_section_id": null,
+      "event_id": 18,
+      "code": "T1302",
+      "capacity": null,
+      "available": null
+    }
+  ],
+  "seat_counts_by_section": {
+    "195": 6,
+    "194": 4,
+    "217": 2,
+    "199": 12,
+    "215": 6,
+    "193": 2,
+    "202": 6,
+    "210": 13,
+    "211": 6,
+    "221": 2,
+    "190": 8,
+    "184": 8,
+    "196": 2,
+    "226": 2,
+    "209": 4,
+    "212": 8,
+    "218": 1,
+    "231": 8,
+    "214": 6,
+    "198": 8,
+    "216": 8,
+    "203": 1,
+    "192": 8,
+    "187": 2,
+    "208": 3,
+    "228": 2,
+    "204": 11,
+    "225": 88,
+    "206": 121,
+    "207": 29,
+    "220": 8,
+    "222": 1,
+    "200": 1,
+    "201": 2,
+    "213": 1,
+    "229": 1,
+    "205": 1,
+    "223": 4,
+    "219": 6,
+    "197": 9,
+    "230": 1,
+    "224": 1,
+    "227": 1,
+    "180": 128,
+    "189": 182,
+    "191": 1,
+    "183": 57,
+    "188": 1,
+    "186": 188,
+    "182": 100,
+    "185": 124,
+    "181": 14,
+    "45": 38,
+    "44": 24,
+    "43": 16,
+    "49": 143,
+    "42": 182,
+    "41": 131,
+    "48": 40,
+    "47": 92,
+    "46": 56,
+    "2": 105,
+    "5": 67,
+    "4": 69,
+    "3": 27,
+    "1": 122,
+    "13": 104,
+    "9": 40,
+    "10": 40,
+    "11": 24,
+    "12": 24,
+    "8": 40,
+    "7": 106,
+    "6": 65,
+    "126": 214,
+    "127": 262,
+    "130": 79,
+    "129": 74,
+    "128": 29,
+    "134": 208,
+    "133": 34,
+    "132": 84,
+    "131": 55,
+    "58": 179,
+    "50": 188,
+    "51": 229,
+    "57": 36,
+    "56": 88,
+    "55": 37,
+    "54": 81,
+    "53": 56,
+    "52": 28,
+    "135": 19,
+    "138": 35,
+    "145": 34,
+    "144": 46,
+    "143": 20,
+    "140": 42,
+    "141": 105,
+    "142": 56,
+    "139": 108,
+    "136": 107,
+    "137": 66,
+    "152": 58,
+    "148": 26,
+    "147": 50,
+    "146": 42,
+    "150": 99,
+    "151": 54,
+    "149": 54,
+    "114": 201,
+    "117": 77,
+    "116": 72,
+    "115": 34,
+    "120": 39,
+    "119": 80,
+    "118": 56,
+    "125": 166,
+    "113": 84,
+    "121": 32,
+    "122": 28,
+    "123": 26,
+    "124": 32,
+    "26": 126,
+    "21": 42,
+    "20": 106,
+    "19": 63,
+    "18": 75,
+    "17": 70,
+    "16": 20,
+    "15": 151,
+    "14": 105,
+    "24": 13,
+    "25": 14,
+    "22": 24,
+    "23": 20,
+    "77": 193,
+    "84": 41,
+    "83": 103,
+    "82": 101,
+    "81": 102,
+    "80": 82,
+    "79": 34,
+    "78": 212,
+    "85": 182,
+    "93": 26,
+    "92": 32,
+    "91": 29,
+    "90": 32,
+    "89": 26,
+    "88": 22,
+    "87": 114,
+    "94": 81,
+    "86": 31,
+    "179": 213,
+    "172": 232,
+    "171": 208,
+    "178": 46,
+    "177": 114,
+    "176": 89,
+    "175": 118,
+    "174": 97,
+    "173": 40,
+    "59": 207,
+    "67": 240,
+    "63": 150,
+    "62": 138,
+    "61": 46,
+    "60": 301,
+    "66": 58,
+    "65": 144,
+    "64": 153,
+    "69": 243,
+    "68": 125,
+    "72": 51,
+    "71": 36,
+    "70": 19,
+    "76": 179,
+    "75": 23,
+    "74": 66,
+    "73": 69,
+    "112": 253,
+    "105": 261,
+    "111": 46,
+    "110": 101,
+    "109": 100,
+    "108": 119,
+    "107": 106,
+    "106": 38,
+    "104": 152,
+    "162": 179,
+    "170": 304,
+    "163": 323,
+    "169": 20,
+    "168": 100,
+    "167": 89,
+    "166": 96,
+    "165": 100,
+    "164": 18,
+    "99": 85,
+    "98": 100,
+    "97": 39,
+    "95": 212,
+    "103": 182,
+    "102": 40,
+    "101": 113,
+    "100": 114,
+    "96": 265
+  }
+}

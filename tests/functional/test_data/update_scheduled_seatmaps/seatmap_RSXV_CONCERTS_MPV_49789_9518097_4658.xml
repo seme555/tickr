@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:02:31.848-04:00">
+<seatmap code="T000-2" desc="TURFGAB" displayOrder="1000" height="0" id="4658" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="40,42" code="T1002" desc="(TURFGA2) Turf GA2" height="0" id="8178" type="GENERAL_ADMISSION" width="0">
+<rows/>
+</layout>
+</layouts>
+<trims>
+<trim coord="505,37" enabled="true" id="145067" image_path="" metadata="GA" text="TURF GA - B" type="TEXT"/>
+<trim coord="76,25" enabled="true" id="145068" image_path="" metadata="" target_seat_map_id="4657" text="To TURFGA - B" type="SEAT_MAP_NAVIGATION_LINK"/>
+</trims>
+<section_config>
+<section id="3782" mask="39544-40543"/>
+</section_config>
+<venue_config mask="" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale currency="" display_order="1" id="4534" mask="39544-40543" ref_price=""/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1239" mask="39544-40543"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1226" mask="39544-40543"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask=""/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

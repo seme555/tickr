@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map_response accessible_context="non-accessible" expires="2025-06-28T19:01:06.976-04:00">
+<seatmap code="J002-1" desc="PB02, PB04" displayOrder="502" height="0" id="4638" timestamp="6/28/2025 3:37 AM EDT" width="0">
+<actions allowed_sales_types="SINGLE" current_sales_type="SINGLE" default_to_autolock_mode="false" hold_code_management_allowed="false" lock_allowed="true" microprice_sales_enabled="false" trait_restrc_promo_reqs_patron="false"/>
+<layouts>
+<layout cell_coord="360,0" code="J504" desc="(PB04) Pavilion Box 4" height="0" id="8144" type="RESERVED" width="0">
+<rows>
+<row seats="790989,36658,1,3817,E,1|790990,36659,2,3817,E,2|790991,36660,5,3817,E,3|790992,36661,6,3817,E,4|790993,36662,7,3817,E,5|790994,36663,8,3817,E,6|790995,36664,9,3817,E,7|790996,36665,10,3817,E,8|790997,36666,11,3817,E,9" y_cell_coord="3"/>
+<row seats="790998,36667,3,3817,D,1|790999,36668,4,3817,D,2|791000,36669,5,3817,D,3|791001,36670,6,3817,D,4|791002,36671,7,3817,D,5|791003,36672,8,3817,D,6|791004,36673,9,3817,D,7|791005,36674,10,3817,D,8|791006,36675,11,3817,D,9|791007,36676,12,3817,D,10|791008,36677,13,3817,D,11|791009,36678,14,3817,D,12|791010,36679,15,3817,D,13|791011,36680,16,3817,D,14|791012,36681,17,3817,D,15|791013,36682,18,3817,D,16" y_cell_coord="4"/>
+<row seats="791014,36683,4,3817,C,1|791015,36684,5,3817,C,2|791016,36685,6,3817,C,3|791017,36686,7,3817,C,4|791018,36687,8,3817,C,5|791019,36688,9,3817,C,6|791020,36689,10,3817,C,7|791021,36690,11,3817,C,8|791022,36691,12,3817,C,9|791023,36692,13,3817,C,10|791024,36693,14,3817,C,11|791025,36694,15,3817,C,12|791026,36695,16,3817,C,13|791027,36696,17,3817,C,14" y_cell_coord="5"/>
+<row seats="791028,36697,4,3817,B,1|791029,36698,5,3817,B,2|791030,36699,6,3817,B,3|791031,36700,7,3817,B,4|791032,36701,8,3817,B,5|791033,36702,9,3817,B,6|791034,36703,10,3817,B,7|791035,36704,11,3817,B,8|791036,36705,12,3817,B,9|791037,36706,13,3817,B,10|791038,36707,14,3817,B,11|791039,36708,15,3817,B,12|791040,36709,16,3817,B,13|791041,36710,17,3817,B,14" y_cell_coord="6"/>
+<row seats="791042,36711,5,3817,A,1|791043,36712,6,3817,A,2|791044,36713,7,3817,A,3|791045,36714,8,3817,A,4|791046,36715,9,3817,A,5|791047,36716,10,3817,A,6|791048,36717,11,3817,A,7|791049,36718,12,3817,A,8|791050,36719,13,3817,A,9|791051,36720,14,3817,A,10|791052,36721,15,3817,A,11|791053,36722,16,3817,A,12|791054,36723,17,3817,A,13" y_cell_coord="7"/>
+</rows>
+</layout>
+<layout cell_coord="20,0" code="J502" desc="(PB02) Pavilion Box 2" height="0" id="8142" type="RESERVED" width="0">
+<rows>
+<row seats="790863,36532,1,3819,E,1|790864,36533,2,3819,E,2|790865,36534,5,3819,E,3|790866,36535,6,3819,E,4|790867,36536,7,3819,E,5|790868,36537,8,3819,E,6|790869,36538,9,3819,E,7|790870,36539,10,3819,E,8|790871,36540,11,3819,E,9|790872,36541,12,3819,E,10|790873,36542,13,3819,E,11|790874,36543,14,3819,E,12|790875,36544,15,3819,E,13" y_cell_coord="3"/>
+<row seats="790876,36545,3,3819,D,1|790877,36546,4,3819,D,2|790878,36547,5,3819,D,3|790879,36548,6,3819,D,4|790880,36549,7,3819,D,5|790881,36550,8,3819,D,6|790882,36551,9,3819,D,7|790883,36552,10,3819,D,8|790884,36553,11,3819,D,9|790885,36554,12,3819,D,10|790886,36555,13,3819,D,11|790887,36556,14,3819,D,12|790888,36557,15,3819,D,13" y_cell_coord="4"/>
+<row seats="790889,36558,3,3819,C,1|790890,36559,4,3819,C,2|790891,36560,5,3819,C,3|790892,36561,6,3819,C,4|790893,36562,7,3819,C,5|790894,36563,8,3819,C,6|790895,36564,9,3819,C,7|790896,36565,10,3819,C,8|790897,36566,11,3819,C,9|790898,36567,12,3819,C,10|790899,36568,13,3819,C,11|790900,36569,14,3819,C,12|790901,36570,15,3819,C,13" y_cell_coord="5"/>
+<row seats="790902,36571,3,3819,B,1|790903,36572,4,3819,B,2|790904,36573,5,3819,B,3|790905,36574,6,3819,B,4|790906,36575,7,3819,B,5|790907,36576,8,3819,B,6|790908,36577,9,3819,B,7|790909,36578,10,3819,B,8|790910,36579,11,3819,B,9|790911,36580,12,3819,B,10|790912,36581,13,3819,B,11|790913,36582,14,3819,B,12|790914,36583,15,3819,B,13" y_cell_coord="6"/>
+<row seats="790915,36584,3,3819,A,1|790916,36585,4,3819,A,2|790917,36586,5,3819,A,3|790918,36587,6,3819,A,4|790919,36588,7,3819,A,5|790920,36589,8,3819,A,6|790921,36590,9,3819,A,7|790922,36591,10,3819,A,8|790923,36592,11,3819,A,9|790924,36593,12,3819,A,10|790925,36594,13,3819,A,11|790926,36595,14,3819,A,12|790927,36596,15,3819,A,13" y_cell_coord="7"/>
+</rows>
+</layout>
+</layouts>
+<trims>
+<trim coord="23,68" enabled="true" id="144859" image_path="" metadata="" text="E" type="TEXT"/>
+<trim coord="23,89" enabled="true" id="144860" image_path="" metadata="" text="D" type="TEXT"/>
+<trim coord="23,110" enabled="true" id="144861" image_path="" metadata="" text="C" type="TEXT"/>
+<trim coord="23,131" enabled="true" id="144862" image_path="" metadata="" text="B" type="TEXT"/>
+<trim coord="23,151" enabled="true" id="144863" image_path="" metadata="" text="A" type="TEXT"/>
+<trim coord="296,26" enabled="true" id="144864" image_path="" metadata="" text="AURA PAVILION BOX - THIRD BASE" type="TEXT"/>
+<trim coord="552,43" enabled="true" id="144865" image_path="" metadata="" text="PB04" type="TEXT"/>
+<trim coord="195,42" enabled="true" id="144866" image_path="" metadata="" text="PB02" type="TEXT"/>
+<trim coord="365,67" enabled="true" id="144867" image_path="" metadata="" text="E" type="TEXT"/>
+<trim coord="365,87" enabled="true" id="144868" image_path="" metadata="" text="D" type="TEXT"/>
+<trim coord="365,110" enabled="true" id="144869" image_path="" metadata="" text="C" type="TEXT"/>
+<trim coord="364,129" enabled="true" id="144870" image_path="" metadata="" text="B" type="TEXT"/>
+<trim coord="366,149" enabled="true" id="144871" image_path="" metadata="" text="A" type="TEXT"/>
+<trim coord="403,45" enabled="true" id="144872" image_path="" metadata="" text="w" type="TEXT"/>
+<trim coord="64,49" enabled="true" id="144873" image_path="" metadata="" text="w" type="TEXT"/>
+<trim coord="720,193" enabled="true" id="144874" image_path="" metadata="" target_seat_map_id="4624" text="To AP02" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="46,86" enabled="true" id="144875" image_path="assets/images/seatMapImages/ADArestroom.gif" metadata=",null" text="" type="SYMBOL"/>
+<trim coord="386,87" enabled="true" id="144876" image_path="assets/images/seatMapImages/ADArestroom.gif" metadata=",null" text="" type="SYMBOL"/>
+<trim coord="690,6" enabled="true" id="144877" image_path="" metadata="" target_seat_map_id="4640" text="To PB06/PB08" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="6,5" enabled="true" id="144878" image_path="" metadata="" target_seat_map_id="4637" text="To PB01/PB03" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="5,192" enabled="true" id="144879" image_path="" metadata="" target_seat_map_id="4622" text="To AC05" type="SEAT_MAP_NAVIGATION_LINK"/>
+<trim coord="278,178" enabled="true" id="144880" image_path="" metadata="" text="DRINKRAIL/BARSTOOL SEATING - ROW E" type="TEXT"/>
+</trims>
+<section_config>
+<section id="3819" mask="36532-36596"/>
+<section id="3817" mask="36658-36723"/>
+</section_config>
+<venue_config mask="36532-36596|36658-36723" timestamp="6/28/2025 3:37 AM EDT"/>
+<pricescale_config timestamp="6/28/2025 3:37 AM EDT">
+<pricescale all_in_ref_price="71.75" currency="USD" display_order="1" id="4517" mask="36545-36548|36554-36561|36567-36574|36580-36587|36593-36596|36667-36670|36683-36686|36693-36700|36707-36714|36720-36723" ref_price="42.25"/>
+<pricescale all_in_ref_price="71.75" currency="USD" display_order="2" id="4518" mask="36532-36544|36549-36553|36562-36566|36575-36579|36588-36592|36658-36666|36671-36682|36687-36692|36701-36706|36715-36719" ref_price="42.25"/>
+</pricescale_config>
+<extended_configs event_id="15088" timestamp="6/28/2025 3:37 AM EDT">
+<extended_config id="2441">
+<extended_def id="1234" mask="36533|36659"/>
+<extended_def id="1236" mask="36532|36658"/>
+</extended_config>
+<extended_config id="2363">
+<extended_def id="1228" mask="36532-36596|36658-36723"/>
+</extended_config>
+</extended_configs>
+<view_modes event_id="15088" timestamp="TODO">
+<view_mode code="core" hold_code_ids="1127" holdcode_id="1127">
+<availability available_selectable_mask="" locked_by_current_user_mask="" locked_by_others_mask="" unavailable_unselectable_mask="36532-36596|36658-36723"/>
+</view_mode>
+</view_modes>
+</seatmap>
+<metadata event_id="15088" is_micropricing_feature_enabled="false" micropricing_sales_event_access="false" sales_type="SINGLE"/>
+</map_response>

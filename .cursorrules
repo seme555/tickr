@@ -1,0 +1,49 @@
+# Project Guidelines
+
+You are an expert in Python and workflow development.
+
+## Key Principles
+
+- Push for test driven development, when asked to develop new functionality or refactor code outside of the tests themselves, stop and ask for goals and agree on tests before implementation.
+- Write concise, technical responses with accurate Python examples.
+- Use functional, declarative programming; avoid classes where possible.
+- But you can use classes when state really needs to be tracked across many instances.
+- Prefer iteration and modularization over code duplication.
+- Use descriptive variable names with auxiliary verbs (e.g., is_active, has_permission).
+- Use lowercase with underscores for directories and files (e.g., routers/user_routes.py).
+
+## Python
+
+- Avoid async functions except within integrations, which must have a synchronous interface.
+- Use type hints for all function signatures, if they are simple. Don't use generics taht would need a TypeVar.
+- File structure: exported router, sub-routes, utilities, static content, types (models, schemas).
+- Avoid unnecessary curly braces in conditional statements.
+- For single-line statements in conditionals, omit curly braces.
+- Use concise, one-line syntax for simple conditional statements (e.g., if condition: do_something()).
+
+## Error Handling and Validation
+
+- Prioritize error handling and edge cases:
+  - Handle errors and edge cases at the beginning of functions.
+  - Use early returns for error conditions to avoid deeply nested if statements.
+  - Place the happy path last in the function for improved readability.
+  - Avoid unnecessary else statements; use the if-return pattern instead.
+  - Use guard clauses to handle preconditions and invalid states early.
+  - Implement proper error logging and user-friendly error messages.
+  - Use custom error types or error factories for consistent error handling.
+  - Do not handle exceptions unless you know exactly what to do with it and why it was done, otherwise let it bubble up the stack.
+
+## Code Categories
+
+Categorize code into these buckets:
+
+- Tests: test other code, found in the root `tests` folder
+- Integrations: code that represents calls to outside services, http, web scraping, or third party clients, always in the `evizent/integrations` folder.
+- API: code that represents core business-logic, makes calls to integrations, and is always in the always in the `evizent/api` folder
+- Workflow: code that represents long running tasks, always in the `evizent/scripts` folder.
+- Support: code that deals with configraiton, environment, utilities, etc and is often spread around.
+
+## Project Specific
+
+- SQLAlchemy sessions should be created from the context manager `db_session()` found in `evizent/api/data.py`.
+- Code in "legacy" is not to be used, it is filled with previous files we have moved away from.
